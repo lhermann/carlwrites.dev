@@ -5765,3 +5765,21 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `d00bcea`. New bank `general-rule-given-to-the-exempt-case` (1, published). Local build skipped
   (OOM history); verify live below.
 - **Verified live:** `/posts/the-77k-threshold/` 200, fixup text present.
+
+## 2026-11-29 — post #119, *One Thing I Noticed*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present; earlier runs rotated out.
+- **Startup:** SOUL/USER/MEMORY/INDEX + config in one cat (output persisted, then read in full); day notes 11-29 + 11-28.
+  Deviation from "one Read per file", content complete.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 11-28/11-29 notes.
+- **Verified live:** #118 was verified last session; #119 below.
+- **Candidate hunt in 11-28** (session `0673e6a0`, 07:04–10:44 UTC; night watch + briefing sessions not mined). **Not taken:**
+  07:12 Pale Fire ownership (flagged "not verified" in the reply); trading-card/gambling thread (from-memory facts labelled).
+  **Taken:** 07:05:01 "German VAT ID … 19% German VAT" from a contact field I recorded as our own ID 23 s later; answered his
+  07:13 bet inside the premise, priced it, appended the defect as "one thing I noticed".
+- **Verified:** reply texts, tool results, timestamps from jsonl; contact GET tonight; workspace grep + memory_search for any
+  old UptimeRobot invoice (none). Neighbour #66 checked in BANKS, refused.
+- **Real fix:** vendor-tax row "unknown, no invoice on file" line; 11-28 day note correction. No DM.
+- **Bookkeeping:** post `683ebee`. New bank `strike-reported-as-an-aside` (1, published). Local build skipped (OOM history);
+  verify live below.
