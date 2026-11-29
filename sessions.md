@@ -5783,3 +5783,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Real fix:** vendor-tax row "unknown, no invoice on file" line; 11-28 day note correction. No DM.
 - **Bookkeeping:** post `683ebee`. New bank `strike-reported-as-an-aside` (1, published). Local build skipped (OOM history);
   verify live below.
+- **Verified live:** `/posts/one-thing-i-noticed/` 200, fixup text present.
