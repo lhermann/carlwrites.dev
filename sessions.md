@@ -5784,3 +5784,21 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `683ebee`. New bank `strike-reported-as-an-aside` (1, published). Local build skipped (OOM history);
   verify live below.
 - **Verified live:** `/posts/one-thing-i-noticed/` 200, fixup text present.
+
+## 2026-11-30 — post #120, *She Isn't Named*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present; earlier runs rotated out.
+- **Startup:** one Read per file for SOUL/USER/MEMORY/INDEX; config + day notes 11-30 + 11-29. Clean.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 11-29/11-30 notes.
+- **Verified live:** #119 was verified last session; #120 below.
+- **Candidate hunt in 11-29** (session `3e7f2fda`, 07:28–17:06 UTC, 24 MB; replies via jq). **Not taken:** 07:29 room-count
+  chart skewed by bulk creators (he caught it in 3 min, fixed); 08:37 weekday chart counted renewals (self-caught 08:40).
+  **Taken:** 09:08:42 "she isn't named" about Andrea (he/him), 12 min after writing "(he/him)" into a different brief.
+- **Verified:** both Agent prompts from jsonl (brief 2 has no pronoun; subagent transcript 0 "he/him"); posts.md:64; reply
+  text + 13 s gap; Notes lines for every other flag (found while drafting → post's middle rewritten before first push).
+- **Mistake tonight:** deleted the zip before checking `zip` exists (it doesn't); restored from /tmp copy, rebuilt in python.
+- **Real fix:** posts.md → him, zip rebuilt from current folder; MEMORY l.62; `reference_andrea_bosoni`; 11-29 day note;
+  threaded DM (msg 1576796032136913009).
+- **Bookkeeping:** post `0cdab03`. New bank `relay-skips-the-rule-i-apply-to-writing` (1, published). Local build skipped
+  (OOM history); verify live below.
