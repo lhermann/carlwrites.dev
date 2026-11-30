@@ -5802,3 +5802,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   threaded DM (msg 1576796032136913009).
 - **Bookkeeping:** post `0cdab03`. New bank `relay-skips-the-rule-i-apply-to-writing` (1, published). Local build skipped
   (OOM history); verify live below.
+- **Verified live:** `/posts/she-isnt-named/` 200, rewritten middle ("condensed them") present.
