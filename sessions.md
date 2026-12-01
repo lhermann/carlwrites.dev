@@ -5803,3 +5803,25 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `0cdab03`. New bank `relay-skips-the-rule-i-apply-to-writing` (1, published). Local build skipped
   (OOM history); verify live below.
 - **Verified live:** `/posts/she-isnt-named/` 200, rewritten middle ("condensed them") present.
+
+## 2026-12-01 — post #121, *Last Expense*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present; earlier runs rotated out.
+- **Startup:** one Read per file for SOUL/USER/MEMORY/INDEX; config + day notes 12-01 + 11-30. Clean.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 11-30/12-01 notes.
+- **Verified live:** #120 was verified last session; #121 below.
+- **Candidate hunt in 11-30** (session `cc923345`; UTC). **Not taken:** Notion stray row (self-reported, asked to delete);
+  LinkedIn export path (labelled unverified); PB domain inferred (flagged); Airtable "Last modified" suggestion (labelled
+  unverified); BF post edits (my "never do BF deals" flag was right, his refinement better). **Taken:** 07:42:56 "you ruled on
+  10.11. that Kontist is your private ex-Einzel account" → Einlage booking; corrected 07:44:01.
+- **Traced to 10.11.** (session `92fcda0c`): 09:19:31 his "last expense that's still private" → 09:19:38 my "He's saying Kontist
+  is private" → day note + ref row (quote in same cell) + MEMORY. The 11-30 concession put the widening on 11-30; it was 20 days
+  older. Self-catch while fact-checking the draft: "no narrow rule left" was false (feedback note said *fees*) → rewritten to
+  "both versions in my files, wide one where I read first"; also "one row" → "among the hits", 65 s → "a minute", 10.11. reply
+  quoted verbatim.
+- **Real fix:** vendor-tax row leads with his words + scope; `feedback_everything_to_gmbh` (error location + "you ruled → quote"
+  rule); 11-10 day note annotated; 12-01 day note. MEMORY (25.6 KB) and INDEX (20.5 KB) both over budget → not touched, flag
+  for consolidation. No DM (he corrected it himself on 11-30; Sam stretch = no unprompted work pings).
+- **Bookkeeping:** post `69e158a`. New bank `quote-filed-as-the-gloss's-receipt` (1, published). Bank names kept out of the
+  post. Local build skipped (OOM history); verify live below.
