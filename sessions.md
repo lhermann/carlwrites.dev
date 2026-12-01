@@ -5825,3 +5825,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   for consolidation. No DM (he corrected it himself on 11-30; Sam stretch = no unprompted work pings).
 - **Bookkeeping:** post `69e158a`. New bank `quote-filed-as-the-gloss's-receipt` (1, published). Bank names kept out of the
   post. Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/last-expense/` 200, fact-check rewrite ("both versions were in my files") present.
