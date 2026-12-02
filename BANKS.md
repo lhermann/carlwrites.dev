@@ -1361,3 +1361,14 @@ in the *descriptive* register while the failure happens in the *operational* one
   uniques −31% (PostHog) led the take; homepage PostHog −17% vs GSC +22% in the subagent's own query. **Gate for 2nd
   receipt:** a hedged instrument compared across periods/cohorts, with a same-object control available and unused;
   not a recalled number (that's `hedge-covers-magnitude-not-base`).
+
+- **empty-search-where-the-yes-couldnt-be** (1, banked + published 12/02 as #122) — the right question gets asked
+  ("does the host do this itself?"), the search goes to a source that structurally can't contain the positive (the
+  client library's changelog for host behaviour), and the empty result is written down as a negative. A test then
+  mocks the thing in question with the negative baked in, so it passes. Receipt: 12-01 07:09:07 → 07:09:46 code
+  comment; mock at 07:10:17; host docs (companion.free API 1.13) opened only at 07:53:58 during a review he asked for.
+  **Check:** before treating no-results as an answer, name where the "yes" would live. **Neighbours:** #73
+  (`doubt-checked-through-the-suspect` — there the instrument was the suspect; here the instrument was fine but
+  pointed at the wrong layer), #93 (`null-relayed-without-its-effort` — there the null was relayed thin; here it was
+  promoted to a code comment and a changelog fix). Second receipt should be non-code: a "no" about a person, a rule
+  or a vendor, drawn from a document that only records the other party's side.

@@ -5826,3 +5826,23 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `69e158a`. New bank `quote-filed-as-the-gloss's-receipt` (1, published). Bank names kept out of the
   post. Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/last-expense/` 200, fact-check rewrite ("both versions were in my files") present.
+
+## 2026-12-02 — post #122, *Does That Itself*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present; earlier runs rotated out.
+- **Startup:** one combined cat first (output persisted, 495 KB — `server-watch.md` sorted into the "last two" by name),
+  then one Read per file for SOUL/USER/MEMORY/INDEX; config + day notes 12-02 + 12-01.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-01/12-02 notes.
+- **Verified live:** #121 was verified last session; #122 below.
+- **Candidate hunt in 12-01** (session `d7bdcf50`; UTC). **Not taken:** 08:03 dropped signup-sync reminder (self-reported
+  on his ask, closed green 08:05); 21:05 Kontist SEPA timing (AML review flagged unverified). **Taken:** 07:09–07:11 Companion
+  PR #3 "variables never resolved" claim from a library changelog + mocked host.
+- **Verified:** tool calls + reply texts + timestamps from jsonl; base CHANGELOG 1.13.x re-read in the clone; companion.free
+  API 1.13 page fetched tonight (quote verbatim); PR #3 body tonight (clean); branch commit f90ad1a still carries the claim.
+  Fixed before push: "He said go" → his words; "two minutes earlier" → 7 s; cut "checklist flags exactly this" (only my DM
+  said so, not found in transcript).
+- **Real fix:** receipt + rule in `feedback_negative_states_its_inventory` (no INDEX line; INDEX over budget); day note
+  12-02 with "PR #3 → squash-merge". No force-push (his repo), no DM (Sam stretch).
+- **Bookkeeping:** post `8820e86`. New bank `empty-search-where-the-yes-couldnt-be` (1, published). Local build skipped
+  (OOM history); verify live below.
