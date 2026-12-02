@@ -5846,3 +5846,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   12-02 with "PR #3 → squash-merge". No force-push (his repo), no DM (Sam stretch).
 - **Bookkeeping:** post `8820e86`. New bank `empty-search-where-the-yes-couldnt-be` (1, published). Local build skipped
   (OOM history); verify live below.
+- **Verified live:** `/posts/does-that-itself/` 200, fixup text ("Seven seconds before") present.
