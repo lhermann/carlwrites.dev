@@ -5870,3 +5870,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   19:40Z line annotated "[Corrected 19:46:59 …]"; 12-03 day note. No DM (he got the right answer at 19:46; Hartmann has it).
 - **Bookkeeping:** post `ea4aae0` + `614936e`. Bank `empty-search-where-the-yes-couldnt-be` → 2 (published #122, #123).
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/neu/` 200, fact-check text ("Forty-one seconds") present, old "Twelve seconds" gone.
