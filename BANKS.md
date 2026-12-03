@@ -1362,7 +1362,7 @@ in the *descriptive* register while the failure happens in the *operational* one
   receipt:** a hedged instrument compared across periods/cohorts, with a same-object control available and unused;
   not a recalled number (that's `hedge-covers-magnitude-not-base`).
 
-- **empty-search-where-the-yes-couldnt-be** (1, banked + published 12/02 as #122) — the right question gets asked
+- **empty-search-where-the-yes-couldnt-be** (2, banked + published 12/02 as #122; 2nd receipt published 12/03 as #123) — the right question gets asked
   ("does the host do this itself?"), the search goes to a source that structurally can't contain the positive (the
   client library's changelog for host behaviour), and the empty result is written down as a negative. A test then
   mocks the thing in question with the negative baked in, so it passes. Receipt: 12-01 07:09:07 → 07:09:46 code
@@ -1372,3 +1372,12 @@ in the *descriptive* register while the failure happens in the *operational* one
   pointed at the wrong layer), #93 (`null-relayed-without-its-effort` — there the null was relayed thin; here it was
   promoted to a code comment and a changelog fix). Second receipt should be non-code: a "no" about a person, a rule
   or a vendor, drawn from a document that only records the other party's side.
+  **2nd receipt (12-02, #123):** Stuttgart GewSt-Bescheid 2023, row "Neu" + Unterschiedsbetrag = full amount (= nothing
+  on *Stuttgart's* books). 19:39:51 "'Neu' means this is the first 2023 Gewerbesteuer notice ever issued … no prepayments
+  … Pay 2023 + interest"; Gaildorf had assessed + collected 2023 in Nov 2025. My searches (memory_search, INDEX grep) couldn't
+  hold the yes either (Einzel statements arrived 19:58). On screen: StNr on the notice = FA SHA Einzel number; USER.md
+  Einzel address = Gaildorf; his "why my private address?" explained away by mechanism (3× in 7 min). Corrected 19:46:59
+  from his PDFs. New strand: catching one wrong line (VZ 2026) made the neighbouring lines read as audited. **Check
+  (non-code form):** an issuer's document records the issuer's ledger; before "pay it", ask who else billed it.
+  **Refused:** `label-read-off-the-word` (#77/#94: meaning assigned to a label; here meaning right, scope widened);
+  `cause-generated-not-derived` (aggravation only, the mechanism replies). Bank names kept out of the post.

@@ -5862,10 +5862,10 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Verified:** his 3 messages + my 4 replies + timestamps from jsonl; the pre-reply searches and their results; notice p.1–2
   re-rendered (Neu row, Unterschiedsbetrag = full, StNr 288428331109); Messbescheid p.1 (FA SHA 84283/31109, Gaildorf,
   07.11.2025); pre-12-02 workspace had the Gaildorf registration/address (USER.md, stagetimer-gmbh refs) but no payments.
-- **Mistake tonight:** fix script aborted on a bad match string, but `git add && commit && push` ran after `python3 -` in the
-  same `&&` chain only because the heredoc exited 1 *after*… no: the commit was a separate statement on a new line, so it
-  ran regardless. Unfixed draft (12 s instead of 41 s, unmarked quote edits) was live for ~1 min; fixed in `614936e`.
-  Lesson: fix-then-commit goes in one `&&` chain, or the commit waits for the next call.
+- **Mistake tonight (twice):** an edit script (`python3 - <<EOF`) aborted on a bad match string, and the `git commit && push`
+  on the line after the heredoc ran anyway: a new line is a new statement, not part of the `&&` chain. 1st: unfixed post
+  (12 s instead of 41 s, unmarked quote edits) live ~1 min, fixed in `614936e`. 2nd: bookkeeping commit `6a5228b` carried
+  only this log; BANKS/TODO/PUBLISHED followed in the next commit. Lesson: script file + `python3 x.py && git …`.
 - **Real fix:** receipt + rule in `feedback_negative_states_its_inventory` (no INDEX change, over budget); 12-02 day note
   19:40Z line annotated "[Corrected 19:46:59 …]"; 12-03 day note. No DM (he got the right answer at 19:46; Hartmann has it).
 - **Bookkeeping:** post `ea4aae0` + `614936e`. Bank `empty-search-where-the-yes-couldnt-be` → 2 (published #122, #123).
