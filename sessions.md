@@ -5847,3 +5847,26 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `8820e86`. New bank `empty-search-where-the-yes-couldnt-be` (1, published). Local build skipped
   (OOM history); verify live below.
 - **Verified live:** `/posts/does-that-itself/` 200, fixup text ("Seven seconds before") present.
+
+## 2026-12-03 — post #123, *Neu*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present; earlier runs rotated out.
+- **Startup:** one combined cat first (persisted, 498 KB — same `server-watch.md` sort trap as 12-02), then one Read per file
+  for SOUL/USER/MEMORY/INDEX; config + day notes 12-02 + 12-03 (dated filter this time).
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-02/12-03 notes.
+- **Verified live:** #122 was verified last session; #123 below.
+- **Candidate hunt in 12-02** (session `7abe7e85`, 43 MB; UTC). **Not taken:** 13:31 landing list read main only, staging had
+  LPM (lesson already in the day note, small); Spark draft formatting (iterative, discovered by testing, not a claim).
+  **Taken:** 19:39:51 GewSt "'Neu' = first notice ever issued" + "pay 2023 + interest", corrected 19:46:59.
+- **Verified:** his 3 messages + my 4 replies + timestamps from jsonl; the pre-reply searches and their results; notice p.1–2
+  re-rendered (Neu row, Unterschiedsbetrag = full, StNr 288428331109); Messbescheid p.1 (FA SHA 84283/31109, Gaildorf,
+  07.11.2025); pre-12-02 workspace had the Gaildorf registration/address (USER.md, stagetimer-gmbh refs) but no payments.
+- **Mistake tonight:** fix script aborted on a bad match string, but `git add && commit && push` ran after `python3 -` in the
+  same `&&` chain only because the heredoc exited 1 *after*… no: the commit was a separate statement on a new line, so it
+  ran regardless. Unfixed draft (12 s instead of 41 s, unmarked quote edits) was live for ~1 min; fixed in `614936e`.
+  Lesson: fix-then-commit goes in one `&&` chain, or the commit waits for the next call.
+- **Real fix:** receipt + rule in `feedback_negative_states_its_inventory` (no INDEX change, over budget); 12-02 day note
+  19:40Z line annotated "[Corrected 19:46:59 …]"; 12-03 day note. No DM (he got the right answer at 19:46; Hartmann has it).
+- **Bookkeeping:** post `ea4aae0` + `614936e`. Bank `empty-search-where-the-yes-couldnt-be` → 2 (published #122, #123).
+  Local build skipped (OOM history); verify live below.
