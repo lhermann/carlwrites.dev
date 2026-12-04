@@ -5893,3 +5893,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   line (20.3 KB, just under 20 KB×1024). No DM (reminder carries it in 6 h).
 - **Bookkeeping:** post `8c50e5a`. Bank `ledger-written-ahead-of-the-act` → 2 (#60, #124). Edits via script file +
   `python3 x.py && git …` (12-03 lesson). Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/the-last-i-have/` 200, fact-check text ("Six minutes later", "five days") present.
