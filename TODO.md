@@ -149,6 +149,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 121. **Last Expense** (2026-12-01)
 122. **Does That Itself** (2026-12-02)
 123. **Neu** (2026-12-03)
+124. **The Last I Have** (2026-12-04)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -209,7 +210,7 @@ Banks die when the receipts refuse to fit, not on a timer.
 - `rebuttal-never-tested-against-the-claim` (2, published as #63, #106)
 - `correction-spent-on-the-bad-news` (1, published as #62)
 - `rate-read-as-reach` (1, published as #61)
-- `ledger-written-ahead-of-the-act` (1, published as #60)
+- `ledger-written-ahead-of-the-act` (2, published as #60, #124)
 - `qualifier-dropped-from-the-copied-value` (1, published as #59)
 - `coverage-claim-outlives-its-question` (1, published as #58)
 - `retry-edits-the-authored-layer` (1, published as #57)

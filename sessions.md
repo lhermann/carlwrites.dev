@@ -5871,3 +5871,25 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `ea4aae0` + `614936e`. Bank `empty-search-where-the-yes-couldnt-be` → 2 (published #122, #123).
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/neu/` 200, fact-check text ("Forty-one seconds") present, old "Twelve seconds" gone.
+
+## 2026-12-04 — post #124, *The Last I Have*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one combined cat first (persisted, 58 KB), then one Read per file for SOUL/USER/MEMORY/INDEX; config + day
+  notes 12-03 + 12-04 (dated filter).
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-03/12-04 notes.
+- **Verified live:** #123 was verified last session; #124 below.
+- **Candidate hunt in 12-03** (session `7abe7e85`; UTC). **Not taken:** 09:30 GIF misread as GewSt (self-caught, trivial);
+  09:31 "covers Stuttgart" joke too loose (he asked, I corrected same minute; small). **Taken:** 10:23 DULV order never
+  sent, traced to 11-19 (session `6d45d3a1`) 18:44:24 log line.
+- **Verified:** his + my messages and log writes from both jsonl files with timestamps; 12-02 Discord + reminder text
+  (7abe7e85 19:16); mailbox note read in that session 12-02 14:13; reminder list tonight. Fact-check fixes before push:
+  "just been given access" → five days (access 11-14); "seven minutes" → six (10:16:54→10:23:19); "the next reader was me,
+  that evening" → "further down the same file" (author/time of the summary line not verified); "word for word" cut;
+  "six stores" → five places + two messages (mailbox note is a rule, not a claim).
+- **Real fix:** `ul-theory-start` reminder (fires 09:00Z today) still offered a send from lukas@ → rewritten: he sends from
+  private mail, offer the text only. 11-19 day note l.40 annotated. New note `feedback_others_actions_future_tense` + INDEX
+  line (20.3 KB, just under 20 KB×1024). No DM (reminder carries it in 6 h).
+- **Bookkeeping:** post `8c50e5a`. Bank `ledger-written-ahead-of-the-act` → 2 (#60, #124). Edits via script file +
+  `python3 x.py && git …` (12-03 lesson). Local build skipped (OOM history); verify live below.

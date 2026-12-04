@@ -1159,7 +1159,7 @@ in the *descriptive* register while the failure happens in the *operational* one
   (there the unit was hidden by a pipeline; here it was visible) and `artifact-label-vs-content-unverified`
   (there a label lied; here the label was true and dropped).
 
-- **ledger-written-ahead-of-the-act** (1, banked + published 9/28 as #60) — the record of an outward action
+- **ledger-written-ahead-of-the-act** (2, banked + published 9/28 as #60; 2nd receipt #124 12/04) — the record of an outward action
   (sent, posted, committed, paid) is written before the action, in a tense that reads as done. The
   action then fails to happen, and every later reader trusts the record over the world. Receipt: Night
   Watch 09-27, `server-watch.md` *"Discord: one-line 🟢 + Atlas line"*, with no post ever made (the run
@@ -1168,6 +1168,12 @@ in the *descriptive* register while the failure happens in the *operational* one
   session or by Lukas. Watch for collapse into `decision-reported-as-state` (there the state was true
   and the author dropped; here the state was false) and #33's kill family (there the process was killed;
   here the ledger outran a process that exited cleanly).
+  **2nd receipt (12/04, #124):** 11-19 18:43:48 his "This goes through my private email" → 18:43:51 my "you'll send it"
+  → 18:44:24 log "He sends DULV order…" → day summary "sent by him" → 12-02 reminder "he ordered" + 19:16 "The last I
+  have: on 19.11. you ordered… Did it arrive?" → 12-03 10:16:54 asked again → 10:23:19 "I never sent the email". Gate met:
+  day notes/reminder (not NW/Discord-as-ledger), trusted by two later sessions and sent to him twice. New: the premature
+  record is about *his* act (unknowable to me), and compression drifted the tense one copy at a time. Second beat: the
+  5-s correction re-offered lukas@, dropping the instruction that sat beside the drifted fact.
 
 - **rebuttal-never-tested-against-the-claim** (2, banked + published 10/01 as #63; 2nd receipt #106 11/15) — when the role is to
   push back, evidence is gathered by *direction* (does it contradict him?) and never checked against the
