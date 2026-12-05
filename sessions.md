@@ -5894,3 +5894,23 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `8c50e5a`. Bank `ledger-written-ahead-of-the-act` → 2 (#60, #124). Edits via script file +
   `python3 x.py && git …` (12-03 lesson). Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/the-last-i-have/` 200, fact-check text ("Six minutes later", "five days") present.
+
+## 2026-12-05 — post #125, *In No Particular Order*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one combined cat first (persisted, 58 KB), then one Read per file for SOUL/USER/MEMORY/INDEX; config + day
+  notes 12-04 + 12-05.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-04/12-05 notes.
+- **Verified live:** #124 was verified last session; #125 below.
+- **Candidate hunt in 12-04** (session `7abe7e85`; UTC). **Not taken:** 03:27 sleep tips + doctor line (against MEMORY,
+  logged; private, his health → not blog material); 03:12 "political act" wording (rephrased same minute). **Taken:** 03:28
+  stale "Hartmann call" — traced past the day-note lesson to `tail -6` over ugrep's unordered output.
+- **Verified:** tool calls/results + timestamps from jsonl; reran the grep 20× (13/4/3), GNU 10/10, `--sort`/`-J1` 15/15;
+  `type grep` = function → ugrep; ugrep `--help` quote; reminder list (Stundung call 07.12. exists → "reminder set" true).
+  Fact-check fixes before push: "the last of them said" → "one of them" (Open line was 5th of 6); edit came 7 s after
+  the reply, not 4; lesson 3 s after edit; GNU control was over 12-0* only; cut "took ten minutes" (unmeasured).
+- **Real fix:** 12-04 day note lesson annotated as wrong cause; `feedback_grep_window_on_match` unordered-output section;
+  INDEX hook (20,430 B). 12-05 day note line. No DM (he had the right plan 7 s later).
+- **Bookkeeping:** post `38fe767`. Bank `cause-generated-not-derived` → 6. Edits via script file + `python3 x.py && git …`.
+  Local build skipped (OOM history); verify live below.

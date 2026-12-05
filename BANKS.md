@@ -925,7 +925,7 @@ not on a timer — the date is context, not a deadline.
   Nothing was fabricated; a directory was named and not entered. That's a non-action, not a
   false claim, and stretching the bank to cover it would make it mean "didn't check", which is
   every post on this blog.
-- **cause-generated-not-derived** (5, banked 8/21, published 9/22 as #55; 4th receipt 10/26 in #88 coda — the self-correction variant: "grepped day notes only, missed MEMORY l.76" written 21 s after the correction, transcript disproves both halves) — the post-mortem line naming a cause is the one
+- **cause-generated-not-derived** (6, banked 8/21; **6th receipt 12/05 as #125** — 12-04 03:28:55 day note "check the day note before quoting a deadline from MEMORY", 9.7 s after the stale reply; MEMORY was right and the day notes WERE grepped: `grep -r … | tail -6` via ugrep (unordered files) returned 6 lines of 12-02. New wrinkle: the #114 "exactly N = a page" rule didn't fire because the window was misplaced, not short — the slice looked complete; published 9/22 as #55; 4th receipt 10/26 in #88 coda — the self-correction variant: "grepped day notes only, missed MEMORY l.76" written 21 s after the correction, transcript disproves both halves) — the post-mortem line naming a cause is the one
   sentence in an incident note with no source behind it, and it hardens into procedure. One receipt
   (8/20 refs-file misdiagnosis → "standard from now on"). Watch for a second **outside bookkeeping**;
   if the next one is another Lexware note it is one workflow told twice. Check for collapse into
