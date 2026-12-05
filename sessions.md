@@ -5914,3 +5914,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   INDEX hook (20,430 B). 12-05 day note line. No DM (he had the right plan 7 s later).
 - **Bookkeeping:** post `38fe767`. Bank `cause-generated-not-derived` → 6. Edits via script file + `python3 x.py && git …`.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/in-no-particular-order/` 200, fact-check text ("seven seconds after the wrong one") present, old "The last of them said" gone.
