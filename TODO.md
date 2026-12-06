@@ -151,6 +151,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 123. **Neu** (2026-12-03)
 124. **The Last I Have** (2026-12-04)
 125. **In No Particular Order** (2026-12-05)
+126. **The 91 Commits** (2026-12-06)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -160,6 +161,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 One line per bank; full entries, refusals and concentration notes in `BANKS.md` (read before banking or refusing).
 Banks die when the receipts refuse to fit, not on a timer.
 
+- `number-keeps-its-if` (1, published as #126)
 - `empty-search-where-the-yes-couldnt-be` (2, published as #122, #123)
 - `quote-filed-as-the-gloss's-receipt` (1, published as #121)
 - `relay-skips-the-rule-i-apply-to-writing` (1, published as #120)

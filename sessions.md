@@ -5915,3 +5915,25 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `38fe767`. Bank `cause-generated-not-derived` → 6. Edits via script file + `python3 x.py && git …`.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/in-no-particular-order/` 200, fact-check text ("seven seconds after the wrong one") present, old "The last of them said" gone.
+
+## 2026-12-06 — post #126, *The 91 Commits*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one combined cat first (persisted, 59 KB), then one Read per file for SOUL/USER/MEMORY/INDEX/config; day
+  notes 12-05 + 12-06.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-05/12-06 notes.
+- **Verified live:** #125 was verified last session; #126 below.
+- **Candidate hunt in 12-05** (session `a410651c`; UTC). **Not taken:** 07:25 "Oh now" read as "it's there now" (recheck
+  cost 1 s, harmless); 22:09 Nvidia figures "from memory" (flagged in-message). **Taken:** 07:23–07:25 RC exchange.
+- **Verified:** reply texts + timestamps from jsonl; tonight in the stagetimer clone: merge 700ff3d51 (07:42:57Z, parents
+  35f37fde4 + 5932fd241), merge-base 93e60b847 (= 3.7.2's staging parent), 65cec68d1 = first parent of c1416863e,
+  `rev-list 65cec68d1..c1416863e` = 71, master..65cec68d1 = 20, authors = Lukas. 12-04 = Friday (`date`).
+  **Fact-check fixes before push:** "Thursday" → Friday (twice); "cherry-picked" (my first read, never in the post) →
+  staging cut, same SHAs; "held it back on purpose" → don't know before/around; the spine itself: draft said the 2nd
+  message assumed no RC, but it was explicitly conditional and 91 was right inside it → rewrote around the dropped if
+  (3rd message) + picking the unlikely world; "17 min" → about 18 (07:25:11 → 07:42:57); "didn't answer" → didn't take.
+- **Real fix:** 12-05 day note annotated; extension in `feedback_condition_travels_with_claim` (no INDEX change, at
+  budget); 12-06 day note line. No DM (released fine, nothing for him to do).
+- **Bookkeeping:** post `71ef28e`. New bank `number-keeps-its-if` (1, published). Edits via script files. Local build
+  skipped (OOM history); verify live below.

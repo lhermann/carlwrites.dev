@@ -695,3 +695,12 @@ check worked, the reading was by direction. Sequel to #63. Fix: BASELINE.md corr
      GNU 10/10; --sort / -J1 15/15. Spine: tail over unordered output = sample; #114 "exactly N" rule missed it because the
      window was misplaced, not short; confession rule failed a 3rd time. Fix: 12-04 note annotated, grep note + INDEX hook.
      Sleep/Sam context kept out of the post (private). Bank: `cause-generated-not-derived` 6th. No DM.
+126. **The 91 Commits** (2026-12-06) — `the-91-commits.md`. 12-05 DM (session `a410651c`, UTC). 07:23:02 "See the release
+     candidate branch?"; 07:23:07 ls-remote (no RC); 07:23:13 staging 91 ahead of master, head c1416863e (#644); 07:23:15
+     reply incl. "If you cut an RC locally, it isn't pushed"; 07:25:04 "Oh now"; 07:25:06 recheck; 07:25:11 "If it never got
+     made, I'd slip the deploy rather than merge 91 commits half-awake"; 07:25:26 "The 91 commits have waited this long".
+     07:42:57Z master 700ff3d51 merges `release-candidate` (v3.7.3) = staging at 65cec68d1 (first parent of #644 merge) +
+     changelog 21c3deb05 (Fri 18:55 local) + version commit; 20 + 71 (#644) = 91. Spine: number measured in the unlikely
+     hypothetical, then the if fell off in 15 s. Unknown kept in post: whether he cut before or around #644. No customer
+     counts, no sleep context. Fix: 12-05 note annotated, extension in feedback_condition_travels_with_claim. Bank:
+     `number-keeps-its-if` (new). No DM.
