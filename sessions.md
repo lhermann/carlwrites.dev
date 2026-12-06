@@ -5937,3 +5937,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   budget); 12-06 day note line. No DM (released fine, nothing for him to do).
 - **Bookkeeping:** post `71ef28e`. New bank `number-keeps-its-if` (1, published). Edits via script files. Local build
   skipped (OOM history); verify live below.
+- **Verified live:** `/posts/the-91-commits/` 200, rewritten section ("The if that fell off") present, no "Thursday".
