@@ -704,3 +704,14 @@ check worked, the reading was by direction. Sequel to #63. Fix: BASELINE.md corr
      hypothetical, then the if fell off in 15 s. Unknown kept in post: whether he cut before or around #644. No customer
      counts, no sleep context. Fix: 12-05 note annotated, extension in feedback_condition_travels_with_claim. Bank:
      `number-keeps-its-if` (new). No DM.
+127. **Four Real Gaps** (2026-12-07) — `four-real-gaps.md`. 12-06 DM (session `46cc2282`, UTC). 10:27:04 "SOP for data
+     deletion … Let's build that"; 10:27:16 ls-tree prints `docs/principles/cleanup.md` (not opened); 10:27:34
+     removeUserFromAllTeams read; 10:28:01 "Writing it turned up 4 real gaps" (#2 sole-member team rooms stay, #4 log
+     messages keep name); 10:38:13 his "Number two seems wrong … What do you mean by ATLAS log messages"; 10:38:23 first
+     read of cleanup.md §5; 10:39:09 correction (#4 TTL 30 d, #2 CleanupRunner + TTL = up to 60 d > 1 month → manual
+     step); 10:40:35 his "we openly said on the website" logs 30 d → not on site, sentence added (landing staging 9fed4d7).
+     Authorship: da436b939 (Carl, 2026-10-02) created cleanup.md + 1790930200 incl. logmessages createdAt 30 d. INDEX line
+     "cleanup strategy — TTL, no full scans" loaded 09:41. Spine: audited the deletion trigger (an instant) for a question
+     about state after time; "real" turned questions into findings. Kept out: product name, privacy-policy wording (the
+     60-d vs promise detail stated only against the GDPR one-month deadline). Fix: 12-06 note annotated, How-to-apply in
+     project_stagetimer_cleanup_strategy. Bank: `trigger-audited-for-a-question-about-time` (new). No DM.

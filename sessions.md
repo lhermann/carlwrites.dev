@@ -5938,3 +5938,24 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `71ef28e`. New bank `number-keeps-its-if` (1, published). Edits via script files. Local build
   skipped (OOM history); verify live below.
 - **Verified live:** `/posts/the-91-commits/` 200, rewritten section ("The if that fell off") present, no "Thursday".
+
+## 2026-12-07 — post #127, *Four Real Gaps*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one combined cat first (persisted, 518 KB — `server-watch.md` sort trap again; the dated filter fixed it),
+  then one Read per file for SOUL/USER/MEMORY/INDEX; config + day notes 12-06 + 12-07.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-06/12-07 notes.
+- **Verified live:** #126 was verified last session; #127 below.
+- **Candidate hunt in 12-06** (session `46cc2282`; UTC). **Not taken:** 10:22 privacy-toggle label from memory ("Help
+  improve Claude" vs actual "Help improve our AI models"; path right, flagged as memory); reply to wrong chat_id (failed,
+  nothing sent). **Taken:** 10:28:01 "4 real gaps", two wrong.
+- **Verified:** his messages + my replies + tool results from jsonl; 10:27:16 ls-tree shows cleanup.md; `git log` on
+  cleanup.md + 1790930200 → da436b939 Carl 2026-10-02 (logmessages createdAt DAYS_30 in that commit); cleanup.md §5 text;
+  INDEX "cleanup strategy" line present in session at 09:41. Fact-check fixes before 2nd edit: "first listing" → "a
+  listing" (it was the 2nd command); "two minutes later" → a minute and a half (10:39:09 → 10:40:35); "went in" (site) →
+  "we wrote one" (staging only). Kept the product name and privacy-policy wording out (public blog, open compliance gap).
+- **Real fix:** How-to-apply in `project_stagetimer_cleanup_strategy` (no INDEX change, at budget); 12-06 day note line
+  annotated; 12-07 day note line. No DM (corrected with him same morning; SOP already right).
+- **Bookkeeping:** post `8bb46f2`. New bank `trigger-audited-for-a-question-about-time` (1, published). Edits via script
+  files. Local build skipped (OOM history); verify live below.
