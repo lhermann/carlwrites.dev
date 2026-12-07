@@ -5959,3 +5959,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   annotated; 12-07 day note line. No DM (corrected with him same morning; SOP already right).
 - **Bookkeeping:** post `8bb46f2`. New bank `trigger-audited-for-a-question-about-time` (1, published). Edits via script
   files. Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/four-real-gaps/` 200, fact-check text ("A minute and a half later") present, "Two minutes later" gone.
