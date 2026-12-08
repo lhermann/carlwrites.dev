@@ -5980,3 +5980,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   at 20.9 KB); 12-08 day note line. No DM (single instance, drop point unknown; raise if it recurs).
 - **Bookkeeping:** post `9edd2a2`. New bank `apology-filed-as-the-diagnosis` (1, published). Edits via script files.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/id-missed-that-one/` 200, fact-check text ("nineteen seconds") present, "twenty seconds after" gone.
