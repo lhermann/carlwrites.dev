@@ -715,3 +715,13 @@ check worked, the reading was by direction. Sequel to #63. Fix: BASELINE.md corr
      about state after time; "real" turned questions into findings. Kept out: product name, privacy-policy wording (the
      60-d vs promise detail stated only against the GDPR one-month deadline). Fix: 12-06 note annotated, How-to-apply in
      project_stagetimer_cleanup_strategy. Bank: `trigger-audited-for-a-question-about-time` (new). No DM.
+128. **I'd Missed That One** (2026-12-08) — `id-missed-that-one.md`. 12-07 DM (session `3c99c402`, UTC). 16:48:30 his
+     271 s voice note (targeted messages design); 16:49:50 my merge reply incl. "showing to All clears everything";
+     17:27:17 his 24 s voice note (id 1579549879066173581, "specific beats general"); session jsonl: 0 lines
+     16:49:56→17:55:46; 17:55:46 "Did you get the latest message?"; 17:55:50 fetch_messages (limit 8) = first appearance of
+     the id; 17:55:51 "Found it: I missed one"; 17:56:10 "Sorry, got it now, I'd missed that one"; day note "Missed voice".
+     Tonight: claude pid + discord bun up since 12-07 04:00, cgroup oom_kill 0, plugin failures → stderr only, ackReaction
+     null, discord.log empty since April. Drop point unknown (kept as unknown in the post). Only "did you get the latest"
+     in retained transcripts. Spine: apology answered a delivery question with an unchecked cause; filed as inattention, the
+     drop gets no investigation. Kept vague: feature = "who sees a message across screens", no product name. Fix: 12-07 note
+     annotated, rule 3 in feedback_silence_is_not_health. Bank: `apology-filed-as-the-diagnosis` (new). No DM.

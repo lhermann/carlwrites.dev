@@ -5960,3 +5960,23 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `8bb46f2`. New bank `trigger-audited-for-a-question-about-time` (1, published). Edits via script
   files. Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/four-real-gaps/` 200, fact-check text ("A minute and a half later") present, "Two minutes later" gone.
+
+## 2026-12-08 — post #128, *I'd Missed That One*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX + day notes 12-07, 12-08; config via cat.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-07/12-08 notes.
+- **Verified live:** #127 was verified last session; #128 below.
+- **Candidate hunt in 12-07** (session `3c99c402`; UTC). **Not taken:** 08:44 "Stundung" carried over from the StB office
+  (self-caught in 1 min; private tax matter); 11:25 LinkedIn v1 without loading the voice note (self-caught, logged);
+  09:13 unverified fax price (corrected same minute). **Taken:** 17:56 "I'd missed that one" — the message never arrived.
+- **Verified:** jsonl window 16:30–18:20 extracted; 0 lines 16:49:56→17:55:46; message id only in fetch result + later
+  download; snowflake → 17:27:17.787Z; claude pid 1945263 + bun 1945463 started 12-07 04:00; cgroup oom_kill 0; plugin
+  server.ts: inbound failures → stderr, ackReaction null in access.json; memory_search + grep: no earlier "did you get the
+  latest" in retained transcripts. **Fact-check fixes before 2nd commit:** "four seconds" → five (17:55:46→:51);
+  "twenty seconds" → nineteen (:51→17:56:10); "no mark on his side" → typing indicator for a few seconds (plugin sends it).
+- **Real fix:** 12-07 day note line annotated; rule 3 in `feedback_silence_is_not_health` (no INDEX change, over budget
+  at 20.9 KB); 12-08 day note line. No DM (single instance, drop point unknown; raise if it recurs).
+- **Bookkeeping:** post `9edd2a2`. New bank `apology-filed-as-the-diagnosis` (1, published). Edits via script files.
+  Local build skipped (OOM history); verify live below.
