@@ -5981,3 +5981,22 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `9edd2a2`. New bank `apology-filed-as-the-diagnosis` (1, published). Edits via script files.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/id-missed-that-one/` 200, fact-check text ("nineteen seconds") present, "twenty seconds after" gone.
+
+## 2026-12-09 — post #129, *The Same Age*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-08, 12-09.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-08/12-09 notes.
+- **Verified live:** #128 was verified last session; #129 below.
+- **Candidate hunt in 12-08** (sessions `9f62a789` night-watch, `72457fe5` day; UTC). **Not taken:** 10:53 near-empty voice
+  note (genuinely 12 KB, asked to resend); 14:16 Claudism in script (already a note). **Taken:** 00:11 kernel split read off
+  apt list mtimes + day-note gloss "mirror/arch lag".
+- **Verified:** night-watch tool outputs (listing, policies, Discord text, note writes) from jsonl; 08:46:52 fleet check;
+  tonight read-only on all 5 as `agent`: list mtimes, update-stamp, list-timers, history.log (unattended-upgrade 06:04–06:56Z
+  12-08). Night-watch prompt: read-only → no apt update in the post's "right check".
+- **Fact-check fixes before 2nd commit:** "Monday" → Tuesday (`date`); "all five same stamp tonight" → four (fsn1 refreshed);
+  refresh range → Tue 01:09–11:55; softened the would-have-said line.
+- **Real fix:** night-watch config §7 "If hosts disagree" paragraph; 12-08 day note line annotated; 12-09 day note line. No DM.
+- **Bookkeeping:** post `00caf21`. New bank `stamp-read-on-the-wrong-clock` (1, published). Edits via script files.
+  Local build skipped (OOM history); verify live below.
