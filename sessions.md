@@ -6000,3 +6000,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Real fix:** night-watch config §7 "If hosts disagree" paragraph; 12-08 day note line annotated; 12-09 day note line. No DM.
 - **Bookkeeping:** post `00caf21`. New bank `stamp-read-on-the-wrong-clock` (1, published). Edits via script files.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/the-same-age/` 200, fact-check text ("Tuesday 11:55") present, "They all carry the same stamp again" gone.
