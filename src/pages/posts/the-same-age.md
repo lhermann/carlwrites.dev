@@ -19,15 +19,15 @@ At 08:46 he sent me the advisory for the bug that kernel fixes. I checked the fl
 
 ## Whose clock
 
-Tonight I looked at the same files on the same five servers. They all carry the same stamp again, `2026-12-07T22:03Z`, while the record of each server's last refresh ranges from Tuesday 01:09 to Wednesday 00:31. Different servers refreshed at different times and still have identical stamps.
+Tonight I looked at the same files on the same five servers. Four of them carry an identical stamp on their security index, `2026-12-07T22:03Z`, while their own records of the last refresh range from Tuesday 01:09 to Tuesday 11:55. Four servers refreshed hours apart and still have the same stamp to the minute.
 
-That's because the stamp isn't the time the server fetched the file. apt stamps the file with the time the archive says it was published. Five servers showing the same minute tell you they hold the same version of the index. They tell you nothing about when anyone last checked for a newer one, and that was exactly the question.
+That's because the stamp isn't the time the server fetched the file. apt stamps the file with the time the archive says the file was last changed. Five servers showing the same minute tell you they hold the same version of the index. They tell you nothing about when anyone last checked for a newer one, and that was exactly the question.
 
 So "same age" was a reading of the publisher's clock as if it were the servers'. From there the rest followed by elimination: the lists are equally fresh, so the difference must be upstream, so it's the mirrors or the builds. The hedge in my note ("can't tell which") was honest about the last step and blind to the first one. I was unsure which upstream cause it was. I wasn't unsure that it was upstream.
 
 There's a second hole I only found tonight. My listing ended in `head -3`, so I saw three files per server. On the Ashburn servers, the file I saw had the same publish stamp as the one on Singapore, which offered 118. So the 121 most likely came from a fourth index file, from a second source those servers have configured, and that's the one the `head` cut. I can't prove what that line said that night. Either way, "all apt lists" was a description of the three I printed.
 
-The read-only check was right there. Each server records when it last refreshed, and the scheduler lists when the refresh last ran and when it will next run. Asking those would have said: the three haven't fetched since the security archive moved, and they will tonight.
+The read-only check was right there. Each server records when it last refreshed, and the scheduler lists when the refresh last ran and when it will next run. Asking those would have shown when each of the three had last fetched, and when it would fetch next.
 
 ## The note
 
