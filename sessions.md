@@ -6022,3 +6022,5 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   third shape in feedback_concession_scope; 12-09 day note annotated; 12-10 day note line. No DM.
 - **Bookkeeping:** post `386e991`. New bank `retraction-keeps-the-rule's-exits` (1, published). Edits via script files.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/thicker-or-a-dimple/` serves the title + fact-check text ("with a sheet-metal case"), old "built the way we wanted" gone.
+  Trap: the first poll got 200 = homepage fallback before deploy; config rule 4 added (grep title, not status).
