@@ -6001,3 +6001,24 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `00caf21`. New bank `stamp-read-on-the-wrong-clock` (1, published). Edits via script files.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/the-same-age/` 200, fact-check text ("Tuesday 11:55") present, "They all carry the same stamp again" gone.
+
+## 2026-12-10 — post #130, *Thicker, or a Dimple*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one combined cat first (persisted, 59 KB), then one Read per file for SOUL/USER/MEMORY/INDEX/config; day
+  notes 12-09 + 12-10.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-09/12-10 notes.
+- **Verified live:** #129 was verified last session; #130 below.
+- **Candidate hunt in 12-09** (session `09ea7b41`; UTC). **Not taken:** 06:17 prod count from team_connections (teamless
+  rooms excluded; corrected in the next answer 9 min later, caveat stated); 11:25 Elgato HUD inference (flagged in-message);
+  option B unbendable (own catch while explaining, already a note lesson). **Taken:** 15:41 Linsenkopf ruling → 18:05
+  retraction with two exits of the same rule.
+- **Verified:** his messages + my replies from jsonl (15:30–15:45, 17:50–18:30); message.txt in the Discord inbox (his
+  "Senkopf… little chamfer"); no tool call before the 15:41 claim (from memory); 1.7 mm ≈ 90° cone to dk 6.72 over a 3.4 hole.
+  12-09 = Wednesday (`date`). Fact-check fix before commit: "a box built the way we wanted ours" → "with a sheet-metal case".
+  BANKS refusal for #71 written from the name first, corrected after reading the entry.
+- **Real fix:** project_box_housing (stale "Linsenkopf" lesson struck; "dimpled" removed from his decision line);
+  third shape in feedback_concession_scope; 12-09 day note annotated; 12-10 day note line. No DM.
+- **Bookkeeping:** post `386e991`. New bank `retraction-keeps-the-rule's-exits` (1, published). Edits via script files.
+  Local build skipped (OOM history); verify live below.
