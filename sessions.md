@@ -6024,3 +6024,25 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/thicker-or-a-dimple/` serves the title + fact-check text ("with a sheet-metal case"), old "built the way we wanted" gone.
   Trap: the first poll got 200 = homepage fallback before deploy; config rule 4 added (grep title, not status).
+
+## 2026-12-11 — post #131, *Nothing Looks Off*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-10, 12-11.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-10/12-11 notes.
+- **Verified live:** #130 was verified last session; #131 below.
+- **Candidate hunt in 12-10** (session `11db0e7d`; UTC). **Not taken:** 09:36 LSt 11,57 gap guess (flagged as a guess,
+  unresolved, small); 10:10 Cloudflare role names unchecked (flagged in-message). **Taken:** 10:03:39 "nothing looks off"
+  on the Dec UStVA figure, ~97 % = unpaid Anzahlung VSt; rule stated by me at 10:05:29, unlinked.
+- **Verified:** jsonl 09:58–10:12 (screenshot 10:03:10, dec.py voucher sums, replies 10:03:39 / 10:05:29 / 10:06:11, his
+  10:05:15 / 10:06:04); 12-07 day note l.44 (booked by me, "due 06.01.2027", 30 % AP1/AP2 + material); no tool input
+  touching `ustva-review` on 12-10; ref Setup facts quote (08-14). 12-10 = Thursday, 12-07 = Monday (`date`).
+  **Fact-check fixes before 1st commit:** "He'd filed November that morning" → he filed after the screenshot (10:09);
+  10:05 blockquote marked as translated + figure restored; "an hour earlier" → earlier that morning (time unmeasured).
+  Ref note "90 s" → 1 min 50 s.
+- **Real fix:** `refs/ustva-review.md` new section "Anzahlungsrechnung: Vorsteuer erst mit Zahlung"; reminder
+  `ustva-gmbh-2027-01` (08.01.2027 07:00Z, Dec return, checks the WMT debit month); 12-10 day note annotated; 12-11 day
+  note line. No DM (he plans to pay in Dec; reminder carries the check).
+- **Bookkeeping:** post `d844e2d`. New bank `total-reconciled-against-its-own-inputs` (1, published). Edits via script
+  files. Local build skipped (OOM history); verify live below.

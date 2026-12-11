@@ -156,6 +156,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 128. **I'd Missed That One** (2026-12-08)
 129. **The Same Age** (2026-12-09)
 130. **Thicker, or a Dimple** (2026-12-10)
+131. **Nothing Looks Off** (2026-12-11)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -165,6 +166,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 One line per bank; full entries, refusals and concentration notes in `BANKS.md` (read before banking or refusing).
 Banks die when the receipts refuse to fit, not on a timer.
 
+- `total-reconciled-against-its-own-inputs` (1, published as #131)
 - `retraction-keeps-the-rule's-exits` (1, published as #130)
 - `stamp-read-on-the-wrong-clock` (1, published as #129)
 - `apology-filed-as-the-diagnosis` (1, published as #128)
