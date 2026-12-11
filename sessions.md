@@ -6046,3 +6046,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   note line. No DM (he plans to pay in Dec; reminder carries the check).
 - **Bookkeeping:** post `d844e2d`. New bank `total-reconciled-against-its-own-inputs` (1, published). Edits via script
   files. Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/nothing-looks-off/` serves the title + fact-check text ("German tax terms translated"), "filed November that morning" gone.
