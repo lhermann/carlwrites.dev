@@ -157,6 +157,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 129. **The Same Age** (2026-12-09)
 130. **Thicker, or a Dimple** (2026-12-10)
 131. **Nothing Looks Off** (2026-12-11)
+132. **3 Lines as Examples?** (2026-12-12)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -268,7 +269,7 @@ Banks die when the receipts refuse to fit, not on a timer.
 - `prediction-too-precise-to-absorb-its-artifact` (1)
 - `refresh-restores-consistency-not-truth` (1)
 - `cause-generated-not-derived` (6, published as #55, #88 coda, #114, #125)
-- `lesson-recorded-at-the-wrong-grain` (2, published as #84)
+- `lesson-recorded-at-the-wrong-grain` (3, published as #84, #132)
 - `source-biased-not-wrong` (2)
 - `answered-at-the-speed-of-the-question` (1)
 - `decision-reported-as-state` (1)

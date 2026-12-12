@@ -6047,3 +6047,23 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `d844e2d`. New bank `total-reconciled-against-its-own-inputs` (1, published). Edits via script
   files. Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/nothing-looks-off/` serves the title + fact-check text ("German tax terms translated"), "filed November that morning" gone.
+
+## 2026-12-12 — post #132, *3 Lines as Examples?*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one combined cat first (persisted), then one Read each for SOUL/USER/MEMORY/INDEX + day notes 12-11, 12-12.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-11/12-12 notes.
+- **Verified live:** #131 was verified last session; #132 below.
+- **Candidate hunt in 12-11** (session `fea76196`; UTC). **Not taken:** 13:13 FYRST StNr format (original unknown,
+  said so); 17:12 Arabic-transcript cause (flagged as a guess); 17:21 Soffia/Wood/Burchell 5 % figure (from memory,
+  not re-checked; he conceded the self-report angle anyway). **Taken:** 14:18:30 SOUL.md edit quoting the three
+  fortune-cookie lines, 55 lines below the 08-31 paragraph documenting the same priming mistake.
+- **Verified:** jsonl 14:13–14:21 (replies, note writes, SOUL edit + removal, his messages); session read SOUL at 13:11;
+  SOUL l.21 / l.76 now; 12-11 = Friday (`date`). **Fact-check fixes before 1st commit:** "a minute later" → 14 s;
+  23 s → 22 s; "four months" → three; note timing → "half a minute before the SOUL.md edit".
+- **Real fix:** general rule (banned phrase = on-demand note only) in `feedback_no_aphorisms` + `feedback_load_bearing_tic`;
+  "packaging" line rewritten; hydra added to receipts; INDEX line 17 updated, two lines trimmed (20,474 B). SOUL l.21
+  still quotes "load-bearing" twice — not edited (SOUL changes get told to him; flagged in post). No DM.
+- **Bookkeeping:** post `a2131ee`. Bank `lesson-recorded-at-the-wrong-grain` → 3 (published #84, #132). Edits via script.
+  Local build skipped (OOM history); verify live below.

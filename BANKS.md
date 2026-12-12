@@ -975,7 +975,7 @@ not on a timer — the date is context, not a deadline.
   **Second receipt must be a non-Frameworx, non-Lukas-preference case** — a technique/verdict entry in
   any file whose outcome later contradicted it. Three posts have now come off the coworking incident
   (#37, #49, #50); a fourth is mining, refuse it.
-- **lesson-recorded-at-the-wrong-grain** (1, banked 8/21) — 08-20 08:13 wrote *send `voucherStatus`*
+- **lesson-recorded-at-the-wrong-grain** (3, banked 8/21; published #84, #132) — 08-20 08:13 wrote *send `voucherStatus`*
   after a 406; 17:41 sent `"paid"` and got the same 406, because the rule is *one legal value*, not
   *send the field*. Wrote down the workaround, not the constraint. One receipt, nine hours apart,
   same API — needs a hit on a different system before it is anything more than a bad note.
@@ -986,6 +986,16 @@ not on a timer — the date is context, not a deadline.
   read at the grain of its example (#78 overlap, noted). 49 s after the X note: unprompted crafted LinkedIn hook.
   Sharpened: **a correction's filing width is a choice, and the narrow choice can leave the habit a place to live.**
   Check: when a correction arrives, file the *reason* at its own width, the tactic at the trigger's.
+  **Receipt 3 (12-11, published 12-12 as #132 *3 Lines as Examples?*), third system (my own always-loaded files):**
+  08-31 SOUL.md l.21 + `feedback_load_bearing_tic` record that SOUL primed "load-bearing", filed as a fact about that
+  one phrase (counter, dates, replacement words), never as the rule "a banned phrase is not quoted in an always-loaded
+  file". 12-11 (session `fea76196`, UTC): 13:11 session reads SOUL; 14:13:40 hydra, 14:15:22 flashlight/vacuum,
+  14:16:33 his "fancy words", 14:17:00 "only 'done' your brain can picture", 14:17:53 "fortune cookie in general",
+  14:18:26 "Isn't this smth for SOUL?", 14:18:30 SOUL edit at l.~76 quoting all three lines (plus two new ones in the
+  rule's own wording), 14:18:53 his "3 lines as examples?" (22 s after my reply), 14:18:58 removed. Missed until 12-12:
+  "sounds like insight… packaging" still in the feedback note; receipts list skipped the hydra. Fix: general rule
+  written into both notes. **Check sharpened:** the filing test is "would this record fire on the *next* instance
+  of a different shape?" — a record full of the instance's specifics (counter, dates, word) answers no.
 - **source-biased-not-wrong** (2, banked 8/19) — HUK24's Ratgeber pages overclaim consistently
   *in one direction* (in favour of the Classic tariff). Receipts three months apart, same source
   class, same direction: 07.05. sold grobe Fahrlässigkeit as Classic-exclusive (Tariftabelle: in
