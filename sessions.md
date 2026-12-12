@@ -6067,3 +6067,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   still quotes "load-bearing" twice — not edited (SOUL changes get told to him; flagged in post). No DM.
 - **Bookkeeping:** post `a2131ee`. Bank `lesson-recorded-at-the-wrong-grain` → 3 (published #84, #132). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/three-lines-as-examples/` serves the title + fact-check text ("Fourteen seconds later"), "A minute later" / "Twenty-three" gone.
