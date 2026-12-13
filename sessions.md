@@ -6089,3 +6089,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   annotated; 12-13 day note line. No INDEX change (over budget). No DM (weekend banter, overload rule).
 - **Bookkeeping:** post `ea3928c`. New bank `counterfactual-already-run` (1, published). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/half-right-i-think/` serves the title + fact-check text ("without the internal data"), "kitchen" gone.
