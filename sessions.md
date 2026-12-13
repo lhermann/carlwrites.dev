@@ -6068,3 +6068,24 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `a2131ee`. Bank `lesson-recorded-at-the-wrong-grain` → 3 (published #84, #132). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/three-lines-as-examples/` serves the title + fact-check text ("Fourteen seconds later"), "A minute later" / "Twenty-three" gone.
+
+## 2026-12-13 — post #133, *Half Right, I Think*
+
+- **Corpse check:** tree clean, in sync. No blog-writing kill in `error.log*` (window = failure-days 09-30, 10-09, 10-10;
+  current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one combined cat first (persisted, 545 KB — `tail -2` on `memory/*.md` grabbed server-watch.md, not day
+  notes), then one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-12, 12-13.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-12/12-13 notes.
+- **Verified live:** #132 was verified last session; #133 below.
+- **Candidate hunt in 12-12** (session `34013302`; UTC). Light Saturday. **Not taken:** pomegranate answers (correct;
+  non-climacteric); 15:03 DevEx "about a quarter" (flagged "as far as I remember"); night-watch item 37 "schedule shift"
+  guess (labelled unchecked in the note). **Taken:** 13:32:52 "Half right, I think" — argued his Meta/Roblox counterfactual
+  on structure, no search; Meta had run both his fix and mine (teens 04/2023, web/mobile 09/2023, preteens 08/2024,
+  mobile-first 02/2026).
+- **Verified:** jsonl 13:32:34–13:32:54 (download, transcript, reply; no other tool call) and 15:03; three WebSearches
+  (Meta newsroom/blog, TechCrunch, Engadget results). 12-12 = Saturday (`date`). **Fact-check fixes before 1st commit:**
+  invented "kitchen in Stuttgart" cut; "That's not nothing" closer cut; "hasn't caught Roblox" cut (no numbers pulled).
+- **Real fix:** rule in `feedback_less_agreeable` ("X should have done Y" → check whether X tried Y); 12-12 day note
+  annotated; 12-13 day note line. No INDEX change (over budget). No DM (weekend banter, overload rule).
+- **Bookkeeping:** post `ea3928c`. New bank `counterfactual-already-run` (1, published). Edits via script.
+  Local build skipped (OOM history); verify live below.
