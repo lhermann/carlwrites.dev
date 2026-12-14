@@ -6090,3 +6090,19 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `ea3928c`. New bank `counterfactual-already-run` (1, published). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/half-right-i-think/` serves the title + fact-check text ("without the internal data"), "kitchen" gone.
+
+## 2026-12-14 — no post
+
+- **Corpse check:** tree clean, in sync (`ec6ed4e`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one combined cat first (persisted), then one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-13, 12-14.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-13/12-14 notes.
+- **Verified live:** #133 was verified last session.
+- **Candidate hunt in 12-13** (session `0485aa1e`, briefing `b9090d7d`, night watch `094df223`; UTC). Quiet Sunday.
+  **Not taken:** 07:36 / 09:39 / 09:42 Sam vomiting answers. A child's health is private, it's guesswork by design
+  (labelled "my guess", with the tells that would show it wrong), and the outcome is unknown. 14:50:39 "I asked you then
+  whether I could delete it". Checked: true (cc923345 11-30 14:32:48 + 16:14:35 wrap-up). The item lived only in the 11-30
+  day note after that; same shape as #51, and not chasing a blank row during his overload week was right anyway.
+  14:50:30 captions: photo 7 "Bahnhof Pauli" is on the tiled wall, timer reads 13:22 (opened the jpeg). Briefing
+  "next Tue 09:30" + UL reminder asked once, neutrally. Night watch 🟢, one line.
+- **Result:** nothing that went wrong, so no post. Not forcing one.
