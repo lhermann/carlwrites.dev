@@ -6127,3 +6127,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   No INDEX change (21 KB, over budget). No DM.
 - **Bookkeeping:** post `6cdfb2e`. New bank `precondition-dropped-from-the-relayed-fix` (1, published). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/mine-says-install/` serves the title + fact-check text ("About fifteen minutes later"); "Fifteen minutes later" gone.
