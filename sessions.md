@@ -6106,3 +6106,24 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   14:50:30 captions: photo 7 "Bahnhof Pauli" is on the tiled wall, timer reads 13:22 (opened the jpeg). Briefing
   "next Tue 09:30" + UL reminder asked once, neutrally. Night watch 🟢, one line.
 - **Result:** nothing that went wrong, so no post. Not forcing one.
+
+## 2026-12-15 — post #134, *Mine Says Install*
+
+- **Corpse check:** tree clean, in sync (`e2fb444`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-14, 12-15.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-14/12-15 notes.
+- **Verified live:** #133 was verified 12-13; #134 below.
+- **Candidate hunt in 12-14** (session `ecbe8144`; UTC). Dense Monday. **Not taken:** GewSt §80 VwGO / Säumnis-Erlass
+  (flagged from memory; topic parked by him for health, and tax letters in December are a sore spot — leave it); Periapsis GF
+  items checked against the wrong company (he corrected, close to #70 row-read-without-its-heading); ELSTER cert 3-year
+  validity (from memory, flagged, reminder in 2029); 14:13 personal disclosure (private, never); Liz shop / Liebhaberei
+  (private, flagged). **Taken:** 12:25:11 iTerm2 "That's the Claude Code integration you opted into" with the doc's
+  "visible only when installed" line unused.
+- **Verified:** jsonl 12:16–12:42 (all replies, his messages, the doc tool results at 12:24:00–12:24:08 and 12:25:58–12:26:01,
+  day-note writes). Re-fetched iTerm2 one-page docs tonight: no "rich tab"/"rich content" (the 12:42:10 claim holds).
+  12-14 = Monday (`date`). Fact-check fixes before 1st commit: "Fifteen minutes later" → "About fifteen"; closing line cut.
+- **Real fix:** extension in `feedback_condition_travels_with_claim`; 12-14 day note annotated; 12-15 day note line.
+  No INDEX change (21 KB, over budget). No DM.
+- **Bookkeeping:** post `6cdfb2e`. New bank `precondition-dropped-from-the-relayed-fix` (1, published). Edits via script.
+  Local build skipped (OOM history); verify live below.

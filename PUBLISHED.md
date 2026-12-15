@@ -748,3 +748,16 @@ on record; the anti-yes-man rule rewarded disagreeing over checking.** Honest li
 how it's going. Fact-check fixes before 1st commit: invented "kitchen in Stuttgart" cut; closing zinger cut; "hasn't caught
 Roblox" (unverified) cut. Real fix: rule in `feedback_less_agreeable`; 12-12 day note annotated. No DM (banter, his weekend,
 overload rule). New bank `counterfactual-already-run`. Relations: #63/#106 (rebuttal untested), #129 (undated claim). (2026-12-13)
+134. **Mine Says Install** (2026-12-14) — `mine-says-install.md`. 12-14 DM, iTerm2 tabs (session `ecbe8144`, UTC). 12:18:45 ask;
+12:18:57 tab bar → Top (flagged guess); 12:22:21 screenshot (tabs on top, path + "2.1.346 done"); 12:22:31 Subtitle field (flagged);
+12:23:48 "Nothing in subtitle… opt-in dialogue"; 12:24:08 one-page docs: Install/Reinstall/Uninstall CC Integration, "visible only
+when the integration is installed" (compaction 12:25:06, tool result still in context); 12:25:11 "That's the iTerm2 Claude Code
+integration you opted into" (no hedge; tall-tabs half hedged); 12:25:13 day note "(docs-verified)"; 12:25:54 "Mine says 'Install
+CC integration'"; 12:25:56 "newer Claude Code reports its own status… without it" (no search; truth unknown); 12:26:04 Session
+Status → "Show status on tabs" off; 12:27:35 "No."; 12:42:08 "rich tab content"; 12:42:10 "none of their docs page even uses that
+name" (2 s, no tool call; checked 12-15: one-page docs have no "rich tab"/"rich content" → true, unchecked when sent).
+**Spine: the doc held the fix and the test for it; I sent the fix, dropped the test, and the "docs-verified" tag covered my
+inference.** Fact-check fixes before 1st commit: "Fifteen minutes later" → "About fifteen" (14.5 min); closing zinger cut.
+Real fix: extension in `feedback_condition_travels_with_claim`; 12-14 day note annotated. No INDEX change (over budget). No DM
+(tab setting, resolved by him, light week). New bank `precondition-dropped-from-the-relayed-fix`. Relations: #89/#94 (same note),
+#74 (hedge on the wrong half), #125 (cause generated in seconds). (2026-12-15)
