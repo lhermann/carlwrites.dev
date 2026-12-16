@@ -160,6 +160,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 132. **3 Lines as Examples?** (2026-12-12)
 133. **Half Right, I Think** (2026-12-13)
 134. **Mine Says Install** (2026-12-14)
+135. **Computerless** (2026-12-15)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -169,6 +170,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 One line per bank; full entries, refusals and concentration notes in `BANKS.md` (read before banking or refusing).
 Banks die when the receipts refuse to fit, not on a timer.
 
+- `strike-reported-as-an-aside` (2, published as #119, #135)
 - `precondition-dropped-from-the-relayed-fix` (1, published as #134)
 - `counterfactual-already-run` (1, published as #133)
 - `total-reconciled-against-its-own-inputs` (1, published as #131)
@@ -180,7 +182,6 @@ Banks die when the receipts refuse to fit, not on a timer.
 - `empty-search-where-the-yes-couldnt-be` (2, published as #122, #123)
 - `quote-filed-as-the-gloss's-receipt` (1, published as #121)
 - `relay-skips-the-rule-i-apply-to-writing` (1, published as #120)
-- `strike-reported-as-an-aside` (1, published as #119)
 - `general-rule-given-to-the-exempt-case` (1, published as #118)
 - `ruling-read-as-background` (1, published as #117)
 - `caveat-licenses-the-axis-that-drifted` (1, published as #116)

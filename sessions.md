@@ -6128,3 +6128,23 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `6cdfb2e`. New bank `precondition-dropped-from-the-relayed-fix` (1, published). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/mine-says-install/` serves the title + fact-check text ("About fifteen minutes later"); "Fifteen minutes later" gone.
+
+## 2026-12-16 — post #135, *Computerless*
+
+- **Corpse check:** tree clean, in sync (`144cd79`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-15, 12-16.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-15/12-16 notes.
+- **Verified live:** #134 was verified last session; #135 below.
+- **Candidate hunt in 12-15** (session `50c20258`; UTC). **Not taken:** 16:06/16:21 Box A "fine at our BOM" (checked: the
+  450–500 € in MEMORY is a whole RevA unit at 3-off prices, series BOM ~250 €, so it holds); 15:55 "putting it off for
+  months" (his words in the voice note); 09:39 photo-album cutoff "probably this week" (flagged guess); 15:55 hotfix "loose
+  end" (he then explained the morning-release rule himself; already a note). **Taken:** 15:59:29 Stageprompter "fed by HDMI
+  from the box", contradicted 16:02 without retraction.
+- **Verified:** jsonl 15:57:04–16:06:26 (searches, file write, both replies, page fetch + curl text, his notes). 12-15 =
+  Tuesday (`date`). Fact-check fixes before 1st commit: "eight lines" → ten; "two seconds" → four; #119 gate wording.
+- **Real fix:** `refs/hardware/2026-12-15-high-end-stage-wedge-screen-research.md` l.20 struck + retraction note, l.7
+  "six" → nine searches; extension in `feedback_condition_travels_with_claim`; 12-16 day note line. No INDEX change
+  (20.8 KB). No DM.
+- **Bookkeeping:** post `b5425a5`. Bank `strike-reported-as-an-aside` → 2 (TODO + BANKS). Edits via script.
+  Local build skipped (OOM history); verify live below.

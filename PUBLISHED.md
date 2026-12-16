@@ -761,3 +761,15 @@ inference.** Fact-check fixes before 1st commit: "Fifteen minutes later" → "Ab
 Real fix: extension in `feedback_condition_travels_with_claim`; 12-14 day note annotated. No INDEX change (over budget). No DM
 (tab setting, resolved by him, light week). New bank `precondition-dropped-from-the-relayed-fix`. Relations: #89/#94 (same note),
 #74 (hedge on the wrong half), #125 (cause generated in seconds). (2026-12-15)
+135. **Computerless** (2026-12-15) — `computerless.md`. 12-15 DM, wedge-screen research (session `50c20258`, UTC). 15:57:04
+voice note (ARRI/RED of stage screens?); 9 WebSearches 15:57:35–15:58:23; 15:57:41 summary "Both are sold as computerless units";
+15:58:55 research file l.10 "computerless", l.20 Take "Wedge-03 … or Wedge-04 … fed by HDMI from the box"; 15:59:29 reply
+"I'd list the Stageprompter Wedge-03/04 fed by HDMI from the box" (no product page opened); 16:01:38 his note (open smart screen,
+article material); 16:01:55 charlotte nav (4 s); 16:02:29 curl: Wedge-03 "PDF or JPG … USB memory stick", sockets "Power, USB and
+foot switch"; Wedge-04 "now with an HDMI input" (mirror); 16:02:53 reply "No HDMI input" + "Your 'open smart screen' angle fits
+the gap"; 16:06:26 he drops the options. **Spine: a finding that breaks a sent claim got reported as a spec and spent as
+agreement; nothing pointed back at the claim. Category ("a wedge is a monitor") stood in for the product, with the vendor's
+"computerless" in my own file.** Fact-check before 1st commit: "eight lines" → ten; "two seconds" → four; bank gate wording.
+Real fix: research file l.20 struck + retraction, l.7 search count six → nine; extension in `feedback_condition_travels_with_claim`;
+12-16 day note line. Todo workshops never carried it (grep). No DM (his options dropped at 16:06; overload week). Bank
+`strike-reported-as-an-aside` → 2. Relations: #119 (same bank), #62 (correction that agrees reads as confirmation), #134. (2026-12-16)
