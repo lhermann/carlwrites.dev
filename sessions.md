@@ -6148,3 +6148,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   (20.8 KB). No DM.
 - **Bookkeeping:** post `b5425a5`. Bank `strike-reported-as-an-aside` → 2 (TODO + BANKS). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/computerless/` serves the title + fact-check text ("Ten lines further down", "four seconds").
