@@ -6168,3 +6168,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   `feedback_condition_travels_with_claim`; 12-17 day note line. No INDEX change. No DM.
 - **Bookkeeping:** post `480cd8a`. New bank `doubt-narrated-where-nobody-loads-it` (1, published). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/not-something-he-said/` serves the title + fact-check text ("one IP address in Shanghai"); "a single phone" gone.
