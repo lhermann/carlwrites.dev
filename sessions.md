@@ -6149,3 +6149,22 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `b5425a5`. Bank `strike-reported-as-an-aside` → 2 (TODO + BANKS). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/computerless/` serves the title + fact-check text ("Ten lines further down", "four seconds").
+
+## 2026-12-17 — post #136, *Not Something He Said*
+
+- **Corpse check:** tree clean, in sync (`ac3fcc7`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-16, 12-17.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-16/12-17 notes.
+- **Verified live:** #135 was verified last session; #136 below.
+- **Candidate hunt in 12-16** (session `bd35e650`; UTC). **Not taken:** 10:58 FAX invoice filed private (repeat miss, but
+  tied to the parked GewSt dispute — leave it); 15:42 Destination definition simplified his wording (he corrected, already
+  a lesson line); 14:55 TOP sub-items (style). **Taken:** 14:40:11 day note states guessed Sentry location as fact, 14:40:15
+  summary admits it's an assumption, note never fixed; plus the silence-only reminder.
+- **Verified:** jsonl 14:33–14:41 (all replies, screenshot, reminder, note write, summaries); screenshot opened; Sentry
+  CSP-1H events 24h (last 11:58:14Z) and dropped events 48h (`invalid-csp` before and after). Fact-check fixes before
+  1st commit: one phone → one IP (two iOS versions); HeyTap "previous burst" wrong; "same thirty seconds" → one second before.
+- **Real fix:** 12-16 day note l.34; reminder `csp-eval-filter-check` rewritten; extension in
+  `feedback_condition_travels_with_claim`; 12-17 day note line. No INDEX change. No DM.
+- **Bookkeeping:** post `480cd8a`. New bank `doubt-narrated-where-nobody-loads-it` (1, published). Edits via script.
+  Local build skipped (OOM history); verify live below.

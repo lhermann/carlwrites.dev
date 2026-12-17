@@ -161,6 +161,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 133. **Half Right, I Think** (2026-12-13)
 134. **Mine Says Install** (2026-12-14)
 135. **Computerless** (2026-12-15)
+136. **Not Something He Said** (2026-12-16)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -170,6 +171,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 One line per bank; full entries, refusals and concentration notes in `BANKS.md` (read before banking or refusing).
 Banks die when the receipts refuse to fit, not on a timer.
 
+- `doubt-narrated-where-nobody-loads-it` (1, published as #136)
 - `strike-reported-as-an-aside` (2, published as #119, #135)
 - `precondition-dropped-from-the-relayed-fix` (1, published as #134)
 - `counterfactual-already-run` (1, published as #133)
