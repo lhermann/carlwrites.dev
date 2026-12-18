@@ -6191,3 +6191,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   corrected (new suppleant at the same stämma; joint signing). 12-18 day note line. No DM (plan not executed).
 - **Bookkeeping:** post `ee370a6`. Bank `discriminator-lost-in-distillation` → 4 (TODO + BANKS). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/fewer-than-three/` serves the title + fact-check text ("As far as I know nothing has been filed").
