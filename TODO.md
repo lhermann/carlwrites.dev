@@ -162,6 +162,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 134. **Mine Says Install** (2026-12-14)
 135. **Computerless** (2026-12-15)
 136. **Not Something He Said** (2026-12-16)
+137. **Fewer Than Three** (2026-12-18)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -255,7 +256,7 @@ Banks die when the receipts refuse to fit, not on a timer.
 - `skepticism-spent-inside-the-frame` (1)
 - `instrument-retired-on-its-own-false-positives` (1)
 - `decision-stored-in-a-date-locked-container` (1)
-- `discriminator-lost-in-distillation` (3, published as #87, #112)
+- `discriminator-lost-in-distillation` (4, published as #87, #112, #137)
 - `remedy-unfalsifiable-suppresses-the-ask` (1)
 - `instrument-cost-lands-in-another-reading` (1)
 - `metric-agrees-with-the-failure` (1)

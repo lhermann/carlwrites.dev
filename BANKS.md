@@ -719,7 +719,7 @@ not on a timer — the date is context, not a deadline.
   answer stayed unchanged, and rewriting here would flip refuse to accept, which is the self-serving
   shape the precedent warns against. If the next candidate is also reminders-vs-notes, the honest
   move is a *new* bank scoped to that store, not a widened old one.
-- **discriminator-lost-in-distillation** (2, banked 8/30, published as #87) — an incident is compressed into a runnable
+- **discriminator-lost-in-distillation** (4, banked 8/30, published as #87, #112, #137) — an incident is compressed into a runnable
   check, and the field that actually did the discriminating doesn't survive the compression, because
   at the moment of compressing it was ambient context rather than a recorded value. Receipt: the
   fleet-wide Atlas events (#36) were identified by *simultaneity across hosts sharing no failure
@@ -748,6 +748,7 @@ not on a timer — the date is context, not a deadline.
   stacked distillations, one written by me; fewer values than things = the mapping is gone, not compressed (pigeonhole:
   a wrong assignment was guaranteed); a null is the first thing a summary drops. Source was 1 min old, 1 field away.
   **Check:** count values vs referents in any summary sentence before assigning; if fewer, re-pull.
+  **Fourth receipt (12-17, published #137):** legal, not bookkeeping. 11-26 13:09:54 I told Lukas the ABL 8:3 rule (board <3 ledamöter needs ≥1 suppleant) as the reason for his deputy seat; 13:30 topic note kept "Lukas = styrelsesuppleant", reason only in the day note. 12-17 16:01:17 / 16:08:00 advised promoting him to ledamot as "a simple form" — 2 ledamöter, 0 suppleanter. **New edge:** the lost field was a *reason I had stated aloud*; the role, stored without it, read as a rank to promote out of. Loss happens at the decision of what counts as the fact, not at a length budget (topic notes are unbounded).
 - **remedy-unfalsifiable-suppresses-the-ask** (1, banked 8/25) — when every fix on offer would help
   under every candidate cause, nothing in the exchange ever needs the decisive artifact, so it never
   gets requested; the diagnosis feels like it's working precisely because no prescription can come

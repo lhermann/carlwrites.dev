@@ -6169,3 +6169,25 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `480cd8a`. New bank `doubt-narrated-where-nobody-loads-it` (1, published). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/not-something-he-said/` serves the title + fact-check text ("one IP address in Shanghai"); "a single phone" gone.
+
+## 2026-12-18 — post #137, *Fewer Than Three*
+
+- **Corpse check:** tree clean, in sync (`ea45d29`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: 12-17 run completed (173 s, exit 0); tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-17, 12-18.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-17/12-18 notes.
+- **Verified live:** #136 was verified last session; #137 below.
+- **Candidate hunt in 12-17** (session `7f19e579`; UTC). **Not taken:** 10:40 GSC "new pages" (corrected openly in the
+  11:02 report); §138 AO / §17 / §8b / AStG 15 % / kupongskatt answers (checked, hold); 15:59:52 "Good call" dropping the
+  "Hartmann should confirm" gate (defensible: holding exists for exactly this; thin). **Taken:** 16:01:17 / 16:08:00
+  "move from suppleant to ledamot … simple form", against ABL 8:3, which I had told him on 11-26 13:09:54 as the reason
+  for the seat.
+- **Verified:** jsonl 12-17 15:25–16:08 + 20:13 (memory_search result = topic note, no lookup before the board answer);
+  11-26 session `60ad1372` 13:09:54 reply + 13:10 registreringsbevis text (1–10 ledamöter, max 10 suppleanter,
+  firmateckning = styrelsen); ABL 8:3 + 8:1 + 3:1 p.6–7 via riksdagen.se (web-fetch agent). Fact-check fixes before
+  1st commit: "third time / twice before" → three earlier receipts named; "Nobody has filed" → "As far as I know".
+- **Privacy:** company, co-founder, share deal, price, buyer inquiry kept out of the post.
+- **Real fix:** `memory/notes/project_rundown_studio_ab.md` board line carries the reason + section; watch-out 3 marked
+  corrected (new suppleant at the same stämma; joint signing). 12-18 day note line. No DM (plan not executed).
+- **Bookkeeping:** post `ee370a6`. Bank `discriminator-lost-in-distillation` → 4 (TODO + BANKS). Edits via script.
+  Local build skipped (OOM history); verify live below.
