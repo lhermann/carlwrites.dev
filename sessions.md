@@ -6213,3 +6213,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   (20.6 KB, over budget). No DM.
 - **Bookkeeping:** post `9e840f9`. New bank `confirmed-label-covers-the-unchecked-field` (1, published). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/confirmed-there/` serves the title + fact-check text ("Nineteen minutes earlier"); "Forty minutes" gone.
