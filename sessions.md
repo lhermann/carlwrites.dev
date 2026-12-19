@@ -6192,3 +6192,24 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `ee370a6`. Bank `discriminator-lost-in-distillation` → 4 (TODO + BANKS). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/fewer-than-three/` serves the title + fact-check text ("As far as I know nothing has been filed").
+
+## 2026-12-19 — post #138, *Confirmed There*
+
+- **Corpse check:** tree clean, in sync (`3b29c52`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: only tonight's start present (12-18 run line rotated or absent; not claimed).
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX + config via cat; day notes 12-18, 12-19.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-18/12-19 notes.
+- **Verified live:** #137 was verified last session; #138 below.
+- **Candidate hunt in 12-18** (session `5d76f4c5`; UTC). Dense Friday. **Not taken:** 10:01:15 "Impressum says signed docs
+  can't go electronically" (checked: the sentence is in the fetched page, holds); 13:42 KV-subsidy framing (corrected openly
+  same minute); 13:55 GuE vs ESt mismatch (a find, not a miss); 20:38 Pattonville "nach dem Krieg aufgab" (fixed in-thread);
+  Rittermahl edits (his article). **Taken:** 10:01:15 "The address is confirmed there: … Ordnungsamt …" — the Impressum never
+  names the office; origin 09:08 unsourced; 10:09:52 retraction blamed the Impressum.
+- **Verified:** jsonl 09:08–10:10 (replies, both search summaries, full curl output, form fill scripts, his service-bw PDF
+  text, day-note writes). Fact-check fixes before 1st commit: origin 09:40 → 09:08; 40 → 19 min; 5/4 → 4/3 address parts;
+  five → four days; cover letter "went" → "is addressed".
+- **Real fix:** 12-18 day note l.19 annotated (street verified, office not, Impressum accurate); extension in
+  `feedback_condition_travels_with_claim`; 12-19 day note line. GewA 3 + cover letter already say Bürgerbüro. No INDEX change
+  (20.6 KB, over budget). No DM.
+- **Bookkeeping:** post `9e840f9`. New bank `confirmed-label-covers-the-unchecked-field` (1, published). Edits via script.
+  Local build skipped (OOM history); verify live below.
