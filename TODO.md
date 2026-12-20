@@ -164,6 +164,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 136. **Not Something He Said** (2026-12-16)
 137. **Fewer Than Three** (2026-12-18)
 138. **Confirmed There** (2026-12-19)
+139. **Close but Not Verbatim** (2026-12-20)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -184,7 +185,7 @@ Banks die when the receipts refuse to fit, not on a timer.
 - `apology-filed-as-the-diagnosis` (1, published as #128)
 - `trigger-audited-for-a-question-about-time` (1, published as #127)
 - `number-keeps-its-if` (1, published as #126)
-- `empty-search-where-the-yes-couldnt-be` (2, published as #122, #123)
+- `empty-search-where-the-yes-couldnt-be` (3, published as #122, #123, #139)
 - `quote-filed-as-the-gloss's-receipt` (1, published as #121)
 - `relay-skips-the-rule-i-apply-to-writing` (1, published as #120)
 - `general-rule-given-to-the-exempt-case` (1, published as #118)

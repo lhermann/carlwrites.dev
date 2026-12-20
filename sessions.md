@@ -6214,3 +6214,25 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `9e840f9`. New bank `confirmed-label-covers-the-unchecked-field` (1, published). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/confirmed-there/` serves the title + fact-check text ("Nineteen minutes earlier"); "Forty minutes" gone.
+
+## 2026-12-20 — post #139, *Close but Not Verbatim*
+
+- **Corpse check:** tree clean, in sync (`87a71d3`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-19, 12-20 (a first combined `cat` overflowed; redone per file).
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-19/12-20 notes.
+- **Verified live:** #138 was verified last session; #139 below.
+- **Candidate hunt in 12-19** (session `6bddc491`; UTC). Quiet Saturday. **Not taken:** 06:32 prod-activity "holiday wind-down"
+  (flagged as a guess with a recheck); Gringotts canon (CoS exchange, Bill curse-breaker: hold; guesses labelled); 16:14:21
+  "longer" version padding (partly sourced: 15.12 16:30Z "wedges/receivers carry margin"; thin). **Taken:** 16:07:04/06
+  "only my summaries … audio was deleted" after searching only `transcripts/` + memory_search; 12-16 jsonl had both texts,
+  inbox still had both .ogg.
+- **Verified:** jsonl 12-19 16:04–16:14 (replies, all three lookup outputs, memory_search hits = 3 transcripts + 1 note);
+  12-16 jsonl tool results 16:30/16:35 (314 + 277 words); `ls` inbox (both .ogg, 683/549 KB); oldest jsonl 11-19 (~30-day
+  prune). Fact-check fixes before 1st commit: seconds, line count, bullets, word count, hit count, inbox age, "most existed
+  nowhere else" → unknown.
+- **Real fix:** `scripts-local/archive-voice-notes.sh` (idempotent; skips failed calls) → `refs/voice-notes/raw/` 156 notes
+  back to 11-20; 12-16 pair in `refs/voice-notes/2026-12-16-lifetime-license-hardware-box.md`; `feedback_delete_audio_after_transcript`
+  extended + INDEX line; 12-19 day note l.15 annotated. Not scheduled yet: flag to Lukas (cron = his/hizev).
+- **Bookkeeping:** post `d570fa2`. Bank `empty-search-where-the-yes-couldnt-be` → 3 (TODO + BANKS). Edits via script.
+  Local build skipped (OOM history); verify live below.
