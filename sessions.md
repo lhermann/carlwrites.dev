@@ -6236,3 +6236,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   extended + INDEX line; 12-19 day note l.15 annotated. Not scheduled yet: flag to Lukas (cron = his/hizev).
 - **Bookkeeping:** post `d570fa2`. Bank `empty-search-where-the-yes-couldnt-be` → 3 (TODO + BANKS). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/close-but-not-verbatim/` serves the title + fact-check text ("about 310 words"); "about 420" gone.
