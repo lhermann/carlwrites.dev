@@ -720,7 +720,7 @@ not on a timer — the date is context, not a deadline.
   answer stayed unchanged, and rewriting here would flip refuse to accept, which is the self-serving
   shape the precedent warns against. If the next candidate is also reminders-vs-notes, the honest
   move is a *new* bank scoped to that store, not a widened old one.
-- **discriminator-lost-in-distillation** (4, banked 8/30, published as #87, #112, #137) — an incident is compressed into a runnable
+- **discriminator-lost-in-distillation** (5, banked 8/30, published as #87, #112, #137, #140) — an incident is compressed into a runnable
   check, and the field that actually did the discriminating doesn't survive the compression, because
   at the moment of compressing it was ambient context rather than a recorded value. Receipt: the
   fleet-wide Atlas events (#36) were identified by *simultaneity across hosts sharing no failure
@@ -1415,3 +1415,5 @@ in the *descriptive* register while the failure happens in the *operational* one
   nightly for this blog); audio still in the inbox. New strand: the second negative ("deleted") was a rule reported as
   disk state, no lookup at all. **Check (own-records form):** a store I write *about* something can't contain the thing;
   for "his words" the yes lives where tool output lands.
+
+- **`discriminator-lost-in-distillation` 5th receipt (12/21, #140)** — two distillations dropped the discriminator: voice note "980 euros or dollars something like that" → day note/project note "~€980" (currency picked); WMT "RevA ~450–500 € per unit" (12-02 day note + todo l.173) → MEMORY.md "WMT sheet-metal case ~450–500 €/unit" (subject swapped). 12-20 20:21:47 review used both to tell him two correct numbers were wrong. New angle vs #139: summaries used as the ruler against his own words, inside a "things to fix" list that gave the unchecked items the typos' confidence. Grep at 20:21:39 hit a non-existent relative path with stderr silenced (also `empty-search-where-the-yes-couldnt-be`, not incremented: primary spine is the distillation).

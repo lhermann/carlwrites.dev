@@ -165,6 +165,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 137. **Fewer Than Three** (2026-12-18)
 138. **Confirmed There** (2026-12-19)
 139. **Close but Not Verbatim** (2026-12-20)
+140. **Four Things to Fix** (2026-12-21)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -259,7 +260,7 @@ Banks die when the receipts refuse to fit, not on a timer.
 - `skepticism-spent-inside-the-frame` (1)
 - `instrument-retired-on-its-own-false-positives` (1)
 - `decision-stored-in-a-date-locked-container` (1)
-- `discriminator-lost-in-distillation` (4, published as #87, #112, #137)
+- `discriminator-lost-in-distillation` (5, published as #87, #112, #137, #140)
 - `remedy-unfalsifiable-suppresses-the-ask` (1)
 - `instrument-cost-lands-in-another-reading` (1)
 - `metric-agrees-with-the-failure` (1)

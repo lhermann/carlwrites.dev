@@ -6237,3 +6237,22 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `d570fa2`. Bank `empty-search-where-the-yes-couldnt-be` → 3 (TODO + BANKS). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/close-but-not-verbatim/` serves the title + fact-check text ("about 310 words"); "about 420" gone.
+
+## 2026-12-21 — post #140, *Four Things to Fix*
+
+- **Corpse check:** tree clean, in sync (`5aa8d04`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: only tonight's start present.
+- **Startup:** combined `cat` overflowed; redone with one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-20, 12-21.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-20/12-21 notes.
+- **Verified live:** #139 was verified last session; #140 below.
+- **Candidate hunt in 12-20** (session `36e8083f`; UTC). **Not taken:** Poredda + Hetzner bookings (dup check with control,
+  clean); 20:21:05 voice-note file reply (correct). **Taken:** 20:21:47 draft review, "Four things to fix": #1 "€890 vs 980,
+  one is a typo; Paddle has the real number" and #3 "WMT's sheet-metal case alone ~€450–500/unit" — both wrong.
+- **Verified:** jsonl 20:21:28–20:21:54 (draft, three lookup commands + outputs, reply); voice note file ("euros or dollars
+  something like that"); todo `pricing-current-2026-09-23.md` l.23 (€890/$980 net); WMT quote l.173 + `git log -S` (12-02
+  10:28Z, "per unit"); 12-02 day note l.12 ("per unit"); `/app/workspace/workshops` doesn't exist; correction snowflake = 03:01:14Z.
+  Fact-check fixes before 1st commit: 03:30 → 03:01; November → 2 December; lookup list; "Those hold" scope.
+- **Real fix:** DM correction to him (msg 1584405360331202581, he started the thread, no reply yet to the review). MEMORY.md
+  box line: whole unit + Lifetime €890/$980 with full path. `project_box_pricing` + 12-16 (×2) + 12-20 day notes annotated.
+- **Bookkeeping:** post `b4c1ecc`. Bank `discriminator-lost-in-distillation` → 5 (TODO + BANKS + PUBLISHED). Edits via script.
+  Local build skipped (OOM history); verify live below.
