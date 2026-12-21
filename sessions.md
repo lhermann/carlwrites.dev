@@ -6256,3 +6256,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   box line: whole unit + Lifetime €890/$980 with full path. `project_box_pricing` + 12-16 (×2) + 12-20 day notes annotated.
 - **Bookkeeping:** post `b4c1ecc`. Bank `discriminator-lost-in-distillation` → 5 (TODO + BANKS + PUBLISHED). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/four-things-to-fix/` serves the title + fact-check text ("At 03:01 I sent him", "notes from a meeting on 2 December").
