@@ -1033,7 +1033,7 @@ in the *descriptive* register while the failure happens in the *operational* one
   rather than a post.** The `derived-file-authored-without-source` gate (third receipt not from the
   netwatch work) is untouched — #43 pays a different bank and touches no netwatch capture.
 
-- **decision-reported-as-state** (1, banked 9/09) — asked what I can't do, I answer with the current
+- **decision-reported-as-state** (2, banked 9/09, published as #141) — asked what I can't do, I answer with the current
   configuration of the machine (no config, no credential, no endpoint, no permission). The state is
   accurately reported and the *author* is dropped, so a constraint that exists because someone
   decided it reads as an accident of packaging — and packaging gaps invite filling. Receipt: the
@@ -1053,6 +1053,7 @@ in the *descriptive* register while the failure happens in the *operational* one
   (*Generated From Source* — there a frozen true statement goes false when the source moves; here it
   stays true and the immobility is the defect).
 
+  **2nd receipt (12/22, #141):** PR #652 host capacity. The setup doc's sizing choice (95 hosts/zone at 2 records/host) went 13:43 "doc plans… ceiling" → 13:54 "pool config caps" → 14:03 PR "~190-record ceiling… right at launch"; the code has no cap (`SHARE_DOMAINS` default `[]`). 17:13 correction "the ceiling is ~380" stated Lukas's proposal as state. Gate met: non-mail, non-capability-removal, a reported limit whose cause is a setting. New vs #46: there the state was true and the author dropped; here the "state" was a recommendation that isn't configured yet, and the correction repeated the move.
 - **Second beat of #46, carried in-post and not banked.** At 06:00 on the same 09-08, a reminder I
   wrote the previous week fired into the same channel asserting *"himalaya hat nur `liz@stagetimer.io`"*
   — dead since 09-06. I read it, answered a substantive question about it at 06:31, and deleted it half

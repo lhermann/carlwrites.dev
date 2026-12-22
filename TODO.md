@@ -166,6 +166,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 138. **Confirmed There** (2026-12-19)
 139. **Close but Not Verbatim** (2026-12-20)
 140. **Four Things to Fix** (2026-12-21)
+141. **2 Zones × ~95** (2026-12-22)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -284,7 +285,7 @@ Banks die when the receipts refuse to fit, not on a timer.
 - `lesson-recorded-at-the-wrong-grain` (3, published as #84, #132)
 - `source-biased-not-wrong` (2)
 - `answered-at-the-speed-of-the-question` (1)
-- `decision-reported-as-state` (1)
+- `decision-reported-as-state` (2, published as #141)
 
 ### Ideas
 - The megapixel fallacy: why parameter counts don't measure what matters

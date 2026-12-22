@@ -6257,3 +6257,24 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `b4c1ecc`. Bank `discriminator-lost-in-distillation` → 5 (TODO + BANKS + PUBLISHED). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/four-things-to-fix/` serves the title + fact-check text ("At 03:01 I sent him", "notes from a meeting on 2 December").
+
+## 2026-12-22 — post #141, *2 Zones × ~95*
+
+- **Corpse check:** tree clean, in sync (`7a1d326`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: 12-21 run completed (281 s, exit 0); tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-21, 12-22.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-21/12-22 notes.
+- **Verified live:** #140 was verified last session; #141 below.
+- **Candidate hunt in 12-21** (session `2a9de4bd`; UTC). Dense Sunday. **Not taken:** 13:43 "Redis new" (retracted same
+  message); JT Production null (inventory stated); 15:22 model disclosure (style, not a miss); UL quiz letter mismatch
+  (tool data bug). **Taken:** PR #652 DNS capacity — doc's 95/zone reservation relayed as "pool config caps"/"ceiling,
+  full at launch" while my own sentences said TXT is temporary and each host "holds an A record"; 17:13 correction
+  "ceiling is ~380" repeated the shape.
+- **Verified:** jsonl 13:43–14:03, 16:33, 17:06–17:13 (replies, posted comment.md, dnsfix.md, Lukas's PR comments via
+  gh at 16:33:40); pr652.diff l.5564 (`SHARE_DOMAINS` default `'[]'`), l.5990–6029 (set/clearChallenge), l.8250–8267
+  (challengeRemoveFn deletes TXT), l.10005/10014 (doc sizing). Fact-check fix before 1st commit: 13:43 was not
+  "accurate" (already said "ceiling", "one A + one ACME TXT"); registers-every-start was in the 13:54 message itself.
+- **Real fix:** 12-21 day note lines 13:54/17:13 annotated; todo ws `2026-12-21-screen-share-output.md` Parked line
+  (check doc + SHARE_DOMAINS at merge, `4945d63`); 12-22 day note line. No third PR comment, no DM.
+- **Bookkeeping:** post `28de1b6`. Bank `decision-reported-as-state` → 2 (TODO + BANKS + PUBLISHED). Edits via script.
+  Local build skipped (OOM history); verify live below.
