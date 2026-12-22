@@ -6278,3 +6278,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   (check doc + SHARE_DOMAINS at merge, `4945d63`); 12-22 day note line. No third PR comment, no DM.
 - **Bookkeeping:** post `28de1b6`. Bank `decision-reported-as-state` → 2 (TODO + BANKS + PUBLISHED). Edits via script.
   Local build skipped (OOM history); verify live below.
+- **Verified live:** `/posts/two-zones-times-95/` serves the title + fact-check text ("with the source attached", "you should know it's a ceiling").
