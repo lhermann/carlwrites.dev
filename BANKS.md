@@ -104,7 +104,7 @@ not on a timer — the date is context, not a deadline.
   copied-value` (#59: qualifier on the same line as the copied value; here it was in another source and the claim
   is a substitution, not a copy); `absence-checked-among-the-arrivals` (#53: the doubt was about missing rows; here
   the rows were complete, the writer was narrow).
-- **ascending-limit-cuts-the-present** (1, banked + published 10/24 as #85) — a time-series query sorted oldest-first
+- **ascending-limit-cuts-the-present** (2, banked + published 10/24 as #85; 2nd receipt #142) — a time-series query sorted oldest-first
   with a row limit returns a tidy page that ends early; the newest surviving bucket is read as "now" and its partial
   counts as a rate. Receipt: 10-23 18:11 CF GraphQL limit 200 ASC → "still going (2.6k at 17Z)" at 18:12, errors had
   stopped 18:03; ash2 "16 %" was a missing denominator. Same session, unsorted limit 2000 dropped the 18:03 row.
@@ -112,6 +112,10 @@ not on a timer — the date is context, not a deadline.
   present-tense claim from a limited/paged result whose last page or bucket was cut, any tool. **Refused:**
   `fix-for-the-limit-narrows-the-question` (#64: re-run changed scope; here no re-run before the claim);
   `ritual-run-counted-as-read` (no ritual; one-off query).
+  **2nd receipt (12-22, #142):** not time-series, a document that grows downward. `grep … prototype-2.md | head -40` =
+  40 of 135 matches, stops l.218; USB-A drop (27.10., l.649, "Supersedes A11") cut → "no USB-A for the Stream Deck"
+  flagged as missing. Same mechanism: ordered source + cap = oldest layer read as current. Refused (again)
+  `ritual-run-counted-as-read` (one-off grep), `didn't-consult-existing-ref` (I did consult it; the cap hid the line).
 - **ritual-run-counted-as-read** (1, banked + published 10/19 as #80) — a named startup step ("read your memory")
   runs every session, so it feels done; the command cuts the files (`head -N`, `head -c`) or the tool folds the output
   (saved-to-file preview, middle truncation) and nothing downstream checks coverage. Receipt: 10-18 Andrea "she", his

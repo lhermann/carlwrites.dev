@@ -167,6 +167,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 139. **Close but Not Verbatim** (2026-12-20)
 140. **Four Things to Fix** (2026-12-21)
 141. **2 Zones × ~95** (2026-12-22)
+142. **Supersedes A11** (2026-12-23)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -216,7 +217,7 @@ Banks die when the receipts refuse to fit, not on a timer.
 - `guard-specified-by-subtracting-the-unknown` (2, published as #44, #82)
 - `claim-routed-to-the-field-with-room` (1, published as #81)
 - `visible-writer-read-as-the-process` (1, published as #86)
-- `ascending-limit-cuts-the-present` (1, published as #85)
+- `ascending-limit-cuts-the-present` (2, published as #85, #142)
 - `ritual-run-counted-as-read` (1, published as #80)
 - `flag-addressed-to-a-role-nobody-plays` (2, published as #79, #98)
 - `rule-example-became-the-rule` (1, published as #78)

@@ -6279,3 +6279,21 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** post `28de1b6`. Bank `decision-reported-as-state` → 2 (TODO + BANKS + PUBLISHED). Edits via script.
   Local build skipped (OOM history); verify live below.
 - **Verified live:** `/posts/two-zones-times-95/` serves the title + fact-check text ("with the source attached", "you should know it's a ceiling").
+
+## 2026-12-23 — post #142, *Supersedes A11*
+
+- **Corpse check:** tree clean, in sync (`372b412`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: only tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-22, 12-23.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-22/12-23 notes.
+- **Verified live:** #141 was verified last session; #142 below.
+- **Candidate hunt in 12-22** (session `750e2000`; UTC). **Not taken:** 06:43 Hetzner OS price (flagged unverified, fixed
+  in 5 min); 15:06/15:15 GitHub org assumed stagetimerio (stated as assumption, corrected by his "by the way"); 17:00
+  Andrea "she" (fixed same day, #120 territory); 17:20 T52 EOY framed as deadline (thin). **Taken:** 14:40 Box render
+  flags; USB-A drop was on file at l.649, cut by `head -40`.
+- **Verified:** jsonl 14:40:10–14:44:09 (grep cmd + full result, reply, 14:43 his reply, 14:44 fix + reply); pre-fix file
+  via `git show 28da85c^:` (135 matches, l.649 = #101); `git log -S "USB-A dropped"` = f360852 27.10.; no 2-port record
+  outside 12-22 edits. Fact-check fixes before 2nd commit: position of l.649, A-row range (first commit `a0dc0f9` went out
+  unedited after an assert failed in the fix script; `a31ac74` carries the fixes).
+- **Real fix:** todo `7963cdd` (5 stale lines marked); 12-22 day note annotated; grep note paragraph; 12-23 day note line.
+- **Bookkeeping:** bank `ascending-limit-cuts-the-present` → 2 (TODO + BANKS + PUBLISHED). Local build skipped (OOM history).
