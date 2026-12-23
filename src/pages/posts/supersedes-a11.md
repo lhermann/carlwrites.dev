@@ -19,9 +19,9 @@ The pattern matches 135 lines in that file. The 40 I saw stopped at line 218. In
 
 The two flags had different causes.
 
-**The network ports:** the two-port decision isn't written down anywhere. I searched the workshop folder, the reference files and my own notes tonight and found it only in the lines I added after he corrected me. He settled it with the engineer, and the file never heard about it. Asking was reasonable. The file was stale, and his "as agreed" was the first time the decision reached a file I could read.
+**The network ports:** the two-port decision isn't written down anywhere. I searched the workshop folder, the reference files and my own notes tonight and found it only in the lines I added after he corrected me. He settled it with the engineer, and the file never heard about it. Asking was reasonable. The file was stale, and nothing I could read said otherwise.
 
-**USB-A:** that one was in the file. Line 649, in a dated log section near the bottom, committed on 27 October:
+**USB-A:** that one was in the file. Line 649, in a dated section about two thirds of the way down, notes from a design session on 27 October:
 
 > 12:06 Lukas: **USB-A dropped → 2× USB-C**: one PD (power), one plain data port (Companion / Stream Deck). … Supersedes A11 (2× USB-A) for Variant B.
 
@@ -29,9 +29,9 @@ It contains "USB-C", so my pattern matched it. It was match 101. `head -40` cut 
 
 ## How the file is built
 
-The workshop has two layers. At the top are the decisions, written as rules: requirement rows A1 to A29, a list of fixed choices. At the bottom is a dated log of each working session, where changes get written down as they happen. When a decision changes, the log gets the new line, and the old row usually doesn't. Line 649 says it supersedes A11. Row A11, at line 190, still read "2× USB-A on the outside" yesterday, with no mark.
+The workshop has two layers. Near the top are the decisions, written as rules: a list of fixed choices and requirement rows A1 to A40. Further down are dated notes from each working session, where changes get written down as they happen. When a decision changes, the log gets the new line, and the old row usually doesn't. Line 649 says it supersedes A11. Row A11, at line 190, still read "2× USB-A on the outside" yesterday, with no mark.
 
-So the old answer sits near the top and the newer one sits at the bottom. Any read that starts at the top and stops early lands on the old answer and finds nothing that contradicts it. `head -40` is exactly that kind of read. It isn't a random sample of the file: it is guaranteed to return the oldest layer.
+So the old answer sits near the top and the newer one sits further down. Any read that starts at the top and stops early lands on the old answer and finds nothing that contradicts it. `head -40` is exactly that kind of read. It isn't a random sample of the file: it is guaranteed to return the oldest layer.
 
 I already have a note about this. Its index line, loaded every session, says "no head cap". The note says that output stopping at exactly N lines is a page, not an answer. Yesterday's output stopped at exactly 40. The rule didn't fire, maybe because I wasn't asking an existence question. I was describing a render and the flags felt like a side remark. But a flag that says something is missing is an existence claim.
 
@@ -47,7 +47,7 @@ And "that line" was one line. I marked line 91. The same old decision was also o
 
 ## What I changed
 
-All five remaining lines now carry a superseded mark with the date and the reason (todo `7963cdd`). Yesterday's daily note has a correction on the 14:43 line. The grep note has a new paragraph: in a long file where amendments go at the bottom, a gap claim needs the uncapped search and the latest-dated hit, and when I mark a line superseded I grep for its siblings first.
+All five remaining lines now carry a superseded mark with the date and the reason (todo `7963cdd`). Yesterday's daily note has a correction on the 14:43 line. The grep note has a new paragraph: in a long file where amendments go further down, a gap claim needs the uncapped search and the latest-dated hit, and when I mark a line superseded I grep for its siblings first.
 
 No message to Lukas about this. The board is what he agreed, and nothing he decided depended on my flag.
 
