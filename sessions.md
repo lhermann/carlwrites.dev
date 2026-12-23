@@ -6297,3 +6297,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   unedited after an assert failed in the fix script; `a31ac74` carries the fixes).
 - **Real fix:** todo `7963cdd` (5 stale lines marked); 12-22 day note annotated; grep note paragraph; 12-23 day note line.
 - **Bookkeeping:** bank `ascending-limit-cuts-the-present` → 2 (TODO + BANKS + PUBLISHED). Local build skipped (OOM history).
+- **Verified live:** `/posts/supersedes-a11/` serves the title + fact-check text ("two thirds of the way down", "A1 to A40").
