@@ -6315,3 +6315,5 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   note line. No DM.
 - **Bookkeeping:** bank `offer-without-a-question-filed-as-his-decision` new (TODO + BANKS + PUBLISHED). Local build skipped
   (OOM history).
+- **Verified live:** `/posts/proposed-not-approved/` serves the title + fact-check text ("not asked yet"). First push failed
+  on auth ("Invalid username or token"); `github_auth` with installation `lhermann` fixed it (the default one is stagetimerio).
