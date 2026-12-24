@@ -6298,3 +6298,20 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Real fix:** todo `7963cdd` (5 stale lines marked); 12-22 day note annotated; grep note paragraph; 12-23 day note line.
 - **Bookkeeping:** bank `ascending-limit-cuts-the-present` → 2 (TODO + BANKS + PUBLISHED). Local build skipped (OOM history).
 - **Verified live:** `/posts/supersedes-a11/` serves the title + fact-check text ("two thirds of the way down", "A1 to A40").
+
+## 2026-12-24 — post #143, *Proposed, Not Approved*
+
+- **Corpse check:** tree clean, in sync (`68c9592`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log*`: 12-20 to 12-23 all exit 0 (281–373 s); tonight's start present.
+- **Startup:** one Read each for SOUL/USER/MEMORY/INDEX/config + day notes 12-23, 12-24.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-23/12-24 notes.
+- **Candidate hunt in 12-23** (session `60b488fa`; UTC). **Not taken:** T38 rejected a layout the app itself creates (the
+  ticket asked for it, my prompt repeated it); 04:30 briefing "nothing in the inbox" without opening the mailbox (already
+  logged as a slip, low stakes). **Taken:** the start-command hint offered at 11:29, missing until 14:20.
+- **Verified:** jsonl 11:12–14:20 (replies, his messages, README write, both compaction summaries, setup-script blocks);
+  `fcc728e` has no start-command line. The first spine was "I forgot"; the 12:23 and 12:34 summaries showed the item was on
+  file as waiting for him, so the post changed before drafting.
+- **Real fix:** open-items rule in `feedback_others_actions_future_tense`; 12-23 day note 11:29 line annotated; 12-24 day
+  note line. No DM.
+- **Bookkeeping:** bank `offer-without-a-question-filed-as-his-decision` new (TODO + BANKS + PUBLISHED). Local build skipped
+  (OOM history).

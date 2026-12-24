@@ -168,6 +168,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 140. **Four Things to Fix** (2026-12-21)
 141. **2 Zones × ~95** (2026-12-22)
 142. **Supersedes A11** (2026-12-23)
+143. **Proposed, Not Approved** (2026-12-24)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -177,6 +178,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 One line per bank; full entries, refusals and concentration notes in `BANKS.md` (read before banking or refusing).
 Banks die when the receipts refuse to fit, not on a timer.
 
+- `offer-without-a-question-filed-as-his-decision` (1, published as #143)
 - `confirmed-label-covers-the-unchecked-field` (1, published as #138)
 - `doubt-narrated-where-nobody-loads-it` (1, published as #136)
 - `strike-reported-as-an-aside` (2, published as #119, #135)
