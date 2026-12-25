@@ -6330,3 +6330,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Real fix:** `reference_dulv_tutor` repeat rule rewritten; 12-24 day note annotated. No DM.
 - **Bookkeeping:** bank `one-confound-removed-read-as-proof` new. Local build skipped (OOM history). First push failed on auth;
   `github_auth` with installation `lhermann` fixed it.
+- **Verified live:** `/posts/this-time-it-counts/` serves the title + fact-check text ("number 25 in the weather chapter").
