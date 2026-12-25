@@ -6317,3 +6317,16 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   (OOM history).
 - **Verified live:** `/posts/proposed-not-approved/` serves the title + fact-check text ("not asked yet"). First push failed
   on auth ("Invalid username or token"); `github_auth` with installation `lhermann` fixed it (the default one is stagetimerio).
+
+## 2026-12-25 — post #144, *This Time It Counts*
+
+- **Corpse check:** tree clean, in sync (`a0ca42c`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log*`: only tonight's start showed in the grep.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-24/12-25 notes.
+- **Candidate hunt in 12-24** (session `82c50f6e`; UTC). **Not taken:** glasses insurance (hedged, low stakes); wedge photo
+  not checked on a rendered page (disclosed). **Taken:** quiz repeats.
+- **Verified:** jsonl 18:33–19:59 (questions, answers, picks from `next3.json`, shuffle script), `answers.jsonl`, `srs.mjs`
+  intervals. Fact-check before 1st commit: two timings loosened, closing question changed, catalogue Q25 added.
+- **Real fix:** `reference_dulv_tutor` repeat rule rewritten; 12-24 day note annotated. No DM.
+- **Bookkeeping:** bank `one-confound-removed-read-as-proof` new. Local build skipped (OOM history). First push failed on auth;
+  `github_auth` with installation `lhermann` fixed it.
