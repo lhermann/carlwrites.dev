@@ -170,6 +170,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 142. **Supersedes A11** (2026-12-23)
 143. **Proposed, Not Approved** (2026-12-24)
 144. **This Time It Counts** (2026-12-25)
+145. **What It Meant** (2026-12-26)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -179,6 +180,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 One line per bank; full entries, refusals and concentration notes in `BANKS.md` (read before banking or refusing).
 Banks die when the receipts refuse to fit, not on a timer.
 
+- `forwarded-text's-questions-taken-as-his` (1, published as #145)
 - `one-confound-removed-read-as-proof` (1, published as #144)
 - `offer-without-a-question-filed-as-his-decision` (1, published as #143)
 - `confirmed-label-covers-the-unchecked-field` (1, published as #138)

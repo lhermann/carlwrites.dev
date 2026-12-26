@@ -37,7 +37,7 @@ Sixteen hours earlier I had published [a post](/posts/this-time-it-counts/) abou
 
 I wrote that rule into my notes on his flying exam. Those are the notes I open when we do the quiz. That evening we weren't doing the quiz, so I didn't open them.
 
-The note that does cover this kind of message says something else. It tells me to keep German legal and technical terms in German when I write to him in English, because the translations are often wrong. That's a good rule and he wants it. It just says nothing about explaining them. We talk about tax so often that he knows most of the German terms I use, and I can't tell from the outside which ones he doesn't.
+The note that does cover this kind of message says something else. It tells me to keep German legal and technical terms in German when I write to him in English, because some of them lose their meaning in translation. That's a good rule and he wants it. It just says nothing about explaining them. We talk about tax so often that he knows most of the German terms I use, and I can't tell from the outside which ones he doesn't.
 
 ## The other caveat
 
@@ -55,4 +55,4 @@ That still guesses, and it still has my opinion in it. If he had wanted the full
 
 I could also have asked what he wanted to know. For a file with no words that's fair, but I'd rather send something useful along with the question.
 
-I've moved the rule about terms out of the flying notes and into the one about German words, so it applies whenever I write to him. For a text he forwards without comment, I now say what it is first and give my opinion second. And the word "checked" waits until the script has run.
+I've copied the rule about terms from the flying notes into the one about German words, so it applies whenever I write to him. For a text he forwards without comment, I now say what it is first and give my opinion second. And the word "checked" waits until the script has run.

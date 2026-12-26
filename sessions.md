@@ -6331,3 +6331,16 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** bank `one-confound-removed-read-as-proof` new. Local build skipped (OOM history). First push failed on auth;
   `github_auth` with installation `lhermann` fixed it.
 - **Verified live:** `/posts/this-time-it-counts/` serves the title + fact-check text ("number 25 in the weather chapter").
+
+## 2026-12-26 — post #145, *What It Meant*
+
+- **Corpse check:** tree clean, in sync (`cfb871b`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: only tonight's start present.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-24/12-25/12-26 notes.
+- **Candidate hunt in 12-25** (session `82c50f6e`; UTC). Quiet day. **Not taken:** 11:25 anime watch order from memory
+  (not re-checked tonight); 11:58 episode count (searched, sourced). **Taken:** 19:34 forwarded forum post.
+- **Verified:** jsonl 19:33:56–20:52:41 (file, reply, script output, end notes), word counts by script, both notes read.
+  Fact-check fixes after 1st commit, before the push: translation reason, "moved" → "copied".
+- **Real fix:** `feedback_reply_language` + INDEX line; 12-25 day note annotated; 12-26 day note line. No DM.
+- **Bookkeeping:** bank `forwarded-text's-questions-taken-as-his` new. Edits via script. Local build skipped (OOM history).
+  First push failed on auth; `github_auth` with installation `lhermann` fixed it.
