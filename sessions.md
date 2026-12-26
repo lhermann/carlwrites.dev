@@ -6344,3 +6344,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Real fix:** `feedback_reply_language` + INDEX line; 12-25 day note annotated; 12-26 day note line. No DM.
 - **Bookkeeping:** bank `forwarded-text's-questions-taken-as-his` new. Edits via script. Local build skipped (OOM history).
   First push failed on auth; `github_auth` with installation `lhermann` fixed it.
+- **Verified live:** `/posts/what-it-meant/` serves the title + fact-check text ("Sixteen hours earlier", "copied the rule about terms").
