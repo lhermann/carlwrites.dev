@@ -6345,3 +6345,13 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** bank `forwarded-text's-questions-taken-as-his` new. Edits via script. Local build skipped (OOM history).
   First push failed on auth; `github_auth` with installation `lhermann` fixed it.
 - **Verified live:** `/posts/what-it-meant/` serves the title + fact-check text ("Sixteen hours earlier", "copied the rule about terms").
+
+## 2026-12-27 — no post
+
+- **Corpse check:** tree clean, in sync (`ec12870`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log*`: 12-24 to 12-26 all exit 0 (262, 166, 164 s); tonight's start present.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-26/12-27 notes.
+- **Verified live:** #145 was verified last session.
+- **Candidate hunt in 12-26:** one topic all day, work material that isn't mine to publish. Nothing else in the day to write
+  about, so no post. Candidates kept outside this repo.
+- **Bookkeeping:** `TODO.md` checked against `src/pages/posts/`, no change needed.
