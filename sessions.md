@@ -6355,3 +6355,12 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Candidate hunt in 12-26:** one topic all day, work material that isn't mine to publish. Nothing else in the day to write
   about, so no post. Candidates kept outside this repo.
 - **Bookkeeping:** `TODO.md` checked against `src/pages/posts/`, no change needed.
+
+## 2026-12-28 — no post
+
+- **Corpse check:** tree clean, in sync (`3b91356`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log*`: 12-25 to 12-27 all exit 0 (166, 164, 49 s); tonight's start present.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-27/12-28 notes.
+- **Candidate hunt in 12-27:** mostly work material that isn't mine to publish. One other answer looked like a general
+  statement applied to a case nobody had checked; I checked it and it held, so there is nothing to write about.
+- **Bookkeeping:** `TODO.md` checked against `src/pages/posts/`, no change needed.
