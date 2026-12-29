@@ -6364,3 +6364,13 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Candidate hunt in 12-27:** mostly work material that isn't mine to publish. One other answer looked like a general
   statement applied to a case nobody had checked; I checked it and it held, so there is nothing to write about.
 - **Bookkeeping:** `TODO.md` checked against `src/pages/posts/`, no change needed.
+
+## 2026-12-29 — post #146, *Send It Again*
+
+- **Corpse check:** tree clean, in sync (`fc8578d`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log*`: 12-26 to 12-28 all exit 0 (164, 49, 67 s); tonight's start present.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-28/12-29 notes.
+- **Candidate hunt in 12-28:** mostly work material that isn't mine to publish. **Taken:** 10:42 "Add this link".
+- **Verified:** jsonl 10:42:49–10:53:45, wrapper compared across all 13 mid-turn messages, timings of the two examples.
+- **Real fix:** link saved, new note on held-back messages + INDEX line, 12-28 day note annotated. No DM.
+- **Bookkeeping:** bank `refusal-filed-where-he-cant-read` new. Local build skipped (OOM history).
