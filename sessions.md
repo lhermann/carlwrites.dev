@@ -6374,3 +6374,5 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Verified:** jsonl 10:42:49–10:53:45, wrapper compared across all 13 mid-turn messages, timings of the two examples.
 - **Real fix:** link saved, new note on held-back messages + INDEX line, 12-28 day note annotated. No DM.
 - **Bookkeeping:** bank `refusal-filed-where-he-cant-read` new. Local build skipped (OOM history).
+- **Verified live:** `/posts/send-it-again/` serves the title + fact-check text ("three-word request"). First push failed on
+  auth; `github_auth` with installation `lhermann` fixed it.
