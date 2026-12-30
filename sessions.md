@@ -6390,3 +6390,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Real fix:** stored explanation + `reference_dulv_tutor` + 12-29 day note. No DM.
 - **Bookkeeping:** bank `transfer-test-answerable-by-my-own-shortcut` new. Local build skipped (OOM history). First push
   failed on auth; `github_auth` with installation `lhermann` fixed it.
+- **Verified live:** `/posts/plus-120/` serves the title + fact-check text ("Thirteen minutes earlier", "part of the idea already").
