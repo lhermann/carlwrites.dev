@@ -172,6 +172,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 144. **This Time It Counts** (2026-12-25)
 145. **What It Meant** (2026-12-26)
 146. **Send It Again** (2026-12-29)
+147. **Plus 120** (2026-12-30)
 
 ### In Draft
 - **The Wrong Teacher** (`drafts/2026-10-10-the-wrong-teacher.md`) — Reshuffle Window seed, personal entry. Awaiting Lukas's review (quotes him verbatim from a DM).
@@ -181,6 +182,7 @@ record. Number, title, date — nothing else (hooks crept to ~250 chars by #64; 
 One line per bank; full entries, refusals and concentration notes in `BANKS.md` (read before banking or refusing).
 Banks die when the receipts refuse to fit, not on a timer.
 
+- `transfer-test-answerable-by-my-own-shortcut` (1, published as #147)
 - `refusal-filed-where-he-cant-read` (1, published as #146)
 - `forwarded-text's-questions-taken-as-his` (1, published as #145)
 - `one-confound-removed-read-as-proof` (1, published as #144)

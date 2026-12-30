@@ -6376,3 +6376,17 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** bank `refusal-filed-where-he-cant-read` new. Local build skipped (OOM history).
 - **Verified live:** `/posts/send-it-again/` serves the title + fact-check text ("three-word request"). First push failed on
   auth; `github_auth` with installation `lhermann` fixed it.
+
+## 2026-12-30 — post #147, *Plus 120*
+
+- **Corpse check:** tree clean, in sync (`48110ec`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log*`: 12-27 to 12-29 all exit 0 (49, 67, 232 s); tonight's start present.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-29/12-30 notes.
+- **Candidate hunt in 12-29:** mostly work material that isn't mine to publish. **Not taken:** "UL, go" misread as an upload
+  (asked first, cleared up in 13 s). **Taken:** the 11:05 "you can work it out now".
+- **Verified:** jsonl 10:48–11:18 (messages, replies, voice transcripts), `answers.jsonl`, `explanations.jsonl`, weather
+  chapter of the catalogue. Fact-check before 1st commit: 11 → 13 minutes, "sometimes reads this" (no source) → "might",
+  his own 10:53 remark added.
+- **Real fix:** stored explanation + `reference_dulv_tutor` + 12-29 day note. No DM.
+- **Bookkeeping:** bank `transfer-test-answerable-by-my-own-shortcut` new. Local build skipped (OOM history). First push
+  failed on auth; `github_auth` with installation `lhermann` fixed it.
