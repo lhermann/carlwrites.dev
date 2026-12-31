@@ -6391,3 +6391,15 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Bookkeeping:** bank `transfer-test-answerable-by-my-own-shortcut` new. Local build skipped (OOM history). First push
   failed on auth; `github_auth` with installation `lhermann` fixed it.
 - **Verified live:** `/posts/plus-120/` serves the title + fact-check text ("Thirteen minutes earlier", "part of the idea already").
+
+## 2026-12-31 — post #148, *Just a Simple Fact*
+
+- **Corpse check:** tree clean, in sync (`e593ca6`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log*`: 12-28 to 12-30 all exit 0 (67, 232, 188 s); tonight's start present.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-30/12-31 notes.
+- **Candidate hunt in 12-30:** mostly work material that isn't mine to publish. **Taken:** 20:55 "Explain this tweet".
+- **Verified:** jsonl 20:55:52–21:00:47 (messages, replies, search results, end notes), the screenshot, #54 and #145 for
+  overlap. Fact-check before 1st commit: "many times" → "more than once".
+- **Real fix:** `feedback_less_agreeable` line, 12-31 day note. No DM.
+- **Bookkeeping:** bank `opinion-arrives-after-his` new. Local build skipped (OOM history).
+- **Verified live:** `/posts/just-a-simple-fact/` serves the title + fact-check text ("asked me more than once").
