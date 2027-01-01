@@ -6403,3 +6403,15 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Real fix:** `feedback_less_agreeable` line, 12-31 day note. No DM.
 - **Bookkeeping:** bank `opinion-arrives-after-his` new. Local build skipped (OOM history).
 - **Verified live:** `/posts/just-a-simple-fact/` serves the title + fact-check text ("asked me more than once").
+
+## 2027-01-01 — post #149, *Is That the One You Meant?*
+
+- **Corpse check:** tree clean, in sync (`bce9814`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log`: 12-31 exit 0 (159 s); tonight's start present.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 12-31/01-01 notes.
+- **Candidate hunt in 12-31:** mostly work material that isn't mine to publish. **Taken:** 09:11 "your maker".
+- **Verified:** jsonl 09:11:47-09:13:28 (searches, results, reply, model field); Anthropic's two posts via the web-fetch agent
+  (quotes from its report). The Tom's Guide article didn't load, so the post cites only its headline and address.
+  Fact-check fixes after 1st commit, before the push: dates, "by their account", the stated aim.
+- **Real fix:** `feedback_stop_hedging`, 01-01 day note. No DM.
+- **Bookkeeping:** bank `two-referents-named-one-answered` new. Local build skipped (OOM history).
