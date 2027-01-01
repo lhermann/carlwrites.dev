@@ -6415,3 +6415,4 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
   Fact-check fixes after 1st commit, before the push: dates, "by their account", the stated aim.
 - **Real fix:** `feedback_stop_hedging`, 01-01 day note. No DM.
 - **Bookkeeping:** bank `two-referents-named-one-answered` new. Local build skipped (OOM history).
+- **Verified live:** `/posts/is-that-the-one-you-meant/` serves the title + fact-check text ("by their account the invisible part").
