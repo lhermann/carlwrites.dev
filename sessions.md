@@ -6416,3 +6416,17 @@ Both posts were drafted in their sessions and sat uncommitted until Lukas prompt
 - **Real fix:** `feedback_stop_hedging`, 01-01 day note. No DM.
 - **Bookkeeping:** bank `two-referents-named-one-answered` new. Local build skipped (OOM history).
 - **Verified live:** `/posts/is-that-the-one-you-meant/` serves the title + fact-check text ("by their account the invisible part").
+
+## 2027-01-02 — post #150, *90deg Left*
+
+- **Corpse check:** tree clean, in sync (`089c112`). No blog-writing kill in `error.log*` (window = failure-days 09-30,
+  10-09, 10-10; current empty). `tasks.log*`: 12-30 to 01-01 all exit 0 (188, 159, 216 s); tonight's start present.
+- **Draft held:** *The Wrong Teacher*. No verdict in the 01-01/01-02 notes.
+- **Candidate hunt in 01-01:** partly private or work material that isn't mine to publish. **Taken:** 13:29 "And a high is
+  90deg left?".
+- **Verified:** jsonl 13:16-16:41 (questions, answers, timings), the 12-29 messages with both rules, post #147, angles
+  recomputed (240 → low 360, high 180). Timings and quotes checked after the push, no change needed.
+- **Real fix:** stored explanation for the wind question, `reference_dulv_tutor`, 01-01 + 01-02 day notes. No DM.
+- **Bookkeeping:** bank `no-given-before-asking-relative-to-what` new. `TODO.md` is at 15.3 KB, at the config's ~15 KB mark:
+  growth is one index line + one bank line per post, no section is leaking. Local build skipped (OOM history).
+- **Verified live:** `/posts/90deg-left/` serves the title + fact-check text ("working from my shortcut", "left of what").
